@@ -14,12 +14,13 @@ Hoxton was released in November 2019 and will be actively maintained until June 
 Greenwich was released in January 2019 (Supporting the Spring Boot 2.1.x line). Regular support for Greenwich will end on January 31, 2020. If critical bugs or security issues arise after that period, they will be patched until December 31, 2020.
 
 ### End of Life Releases
-Finchley was released June 2018 and entered EOL on August 1, 2019 (supporting the Spring Boot 2.0.x line).
+Finchley was released in June 2018 and entered EOL on August 1, 2019 (supporting the Spring Boot 2.0.x line).
 
-Edgware was released in November 2017 and is the last in the Angel line supporting Spring Boot 1.x. It [entered EOL](https://spring.io/blog/2018/07/30/spring-cloud-edgware-eol-aug-1st-2019) on August 1 2019.
+Edgware was released in November 2017 and is the last in the line supporting Spring Boot 1.x. It [entered EOL](https://spring.io/blog/2018/07/30/spring-cloud-edgware-eol-aug-1st-2019) on August 1 2019. Dalston, Camden, Brixton, and Angel are all EOL.
+
 
 ## Third-party dependencies
-Spring Cloud provides managed dependencies for sime third-party libraries. These libraries are upgraded only at the patch level for any given Spring Cloud release. Since we don’t upgrade minor or major versions of third-party libraries with our patch releases, you should check the EOL policies of projects that you depend on since you may find that you’re using a supported version of Spring Cloud against an unsupported third-party library.
+Spring Cloud provides managed dependencies for some third-party libraries. These libraries are upgraded only at the patch level for any given Spring Cloud release. Since we don’t upgrade minor or major versions of third-party libraries with our patch releases, you should check the EOL policies of projects that you depend on since you may find that you’re using a supported version of Spring Cloud against an unsupported third-party library.
 
 ## Commercial Support
 Commercial support for Spring Cloud is available from Pivotal. Please see https://pivotal.io/pivotal-spring-runtime for details.

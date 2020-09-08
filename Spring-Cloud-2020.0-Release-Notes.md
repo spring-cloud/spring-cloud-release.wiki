@@ -8,6 +8,7 @@
 - TODO: describe new Spring Boot spring.config.import=zookeeper:
 - Previously the property to disable the Spring Cloud Config Client Health Indicator was `health.config.enabled=false`. It is now `management.health.config.enabled=false`.
   - TODO: describe previous behavior and new.
+- The `spring-cloud-gateway-core` modules was moved to `spring-cloud-gateway-server`.
 
 # 2020.0.0-M3
 

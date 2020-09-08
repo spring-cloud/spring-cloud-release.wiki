@@ -5,6 +5,7 @@
 - Bootstrap is no longer enabled by default
   - TODO: how to re-enable
 - TODO: describe new Spring Boot spring.config.import=configserver:
+- TODO: describe new Spring Boot spring.config.import=zookeeper:
 - Previously the property to disable the Spring Cloud Config Client Health Indicator was `health.config.enabled=false`. It is now `management.health.config.enabled=false`.
   - TODO: describe previous behavior and new.
 

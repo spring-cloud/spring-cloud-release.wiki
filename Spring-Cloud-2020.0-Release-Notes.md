@@ -11,6 +11,7 @@
 - The `spring-cloud-gateway-core` modules was moved to `spring-cloud-gateway-server`.
 - spring-cloud-bus moves to spring-cloud-function
 - actuator endpoints with dashes changed (bus-* -> bus*)
+- spring.cloud.gateway.global-filter.gateway-metrics.enabled=false new property
 
 # 2020.0.0-M3
 

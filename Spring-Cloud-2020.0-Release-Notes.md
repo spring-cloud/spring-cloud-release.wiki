@@ -36,7 +36,7 @@
 
 - The `spring-cloud-gateway-core` module was moved to `spring-cloud-gateway-server`. If you are using `spring-cloud-gateway-starter` this will not be an issue.
 
-- spring-cloud-bus moves to spring-cloud-function
+- The implementation of spring-cloud-bus was migrated to use spring-cloud-function instead of the legacy annotation-driven model. This should have minimal effect on users.
 
 - actuator endpoints with dashes changed (bus-* -> bus*)
 

@@ -1,7 +1,28 @@
 # Backwards incompatible changes
 
-- Modules removed in spring-cloud-netflix
-  - TODO: detailed list and removed support in other projects
+- As announced, the following modules have been removed from spring-cloud-netflix:
+  - spring-cloud-netflix-archaius
+  - spring-cloud-netflix-concurrency-limits
+  - spring-cloud-netflix-core
+  - spring-cloud-netflix-dependencies
+  - spring-cloud-netflix-hystrix
+  - spring-cloud-netflix-hystrix-contract
+  - spring-cloud-netflix-hystrix-dashboard
+  - spring-cloud-netflix-hystrix-stream
+  - spring-cloud-netflix-ribbon
+  - spring-cloud-netflix-sidecar
+  - spring-cloud-netflix-turbine
+  - spring-cloud-netflix-turbine-stream
+  - spring-cloud-netflix-zuul
+  - spring-cloud-starter-netflix-archaius
+  - spring-cloud-starter-netflix-hystrix
+  - spring-cloud-starter-netflix-hystrix-dashboard
+  - spring-cloud-starter-netflix-ribbon
+  - spring-cloud-starter-netflix-turbine
+  - spring-cloud-starter-netflix-turbine-stream
+  - spring-cloud-starter-netflix-zuul
+
+
 - Bootstrap is no longer enabled by default
   - TODO: how to re-enable
 - TODO: describe new Spring Boot spring.config.import=configserver:
@@ -86,5 +107,4 @@
  - Spring Cloud Zookeeper `3.0.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/28?closed=1))
  - Spring Cloud Commons `3.0.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/72?closed=1))
  - Spring Cloud Openfeign `3.0.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/23?closed=1))
-
 

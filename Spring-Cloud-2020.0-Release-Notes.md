@@ -21,6 +21,7 @@
   - spring-cloud-starter-netflix-turbine
   - spring-cloud-starter-netflix-turbine-stream
   - spring-cloud-starter-netflix-zuul
+  - Support for ribbon, hystrix and zuul was removed across the release train projects.
 
 - Bootstrap, provided by spring-cloud-commons, is no longer enabled by default. If your project requires it, it can be re-enabled by properties or by a new starter.
   - To re-enable by properties set `spring.cloud.bootstrap.enabled=true` or `spring.config.use-legacy-processing=true`. These need to be set as an environment variable, java system property or a command line argument.

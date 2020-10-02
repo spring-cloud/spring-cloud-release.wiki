@@ -41,7 +41,7 @@
 
 - Actuator endpoints with invalid characters (dashes) have been update to remove them:
   - `bus-env` is now `busenv`
-  - `bus-refresh` is now `busenv`
+  - `bus-refresh` is now `busrefresh`
   - `service-registry` is now `serviceregistry`
 
 - spring.cloud.gateway.global-filter.gateway-metrics.enabled=false new property

@@ -1,4 +1,4 @@
-# Backwards incompatible changes
+# Breaking changes
 
 - As [announced](https://spring.io/blog/2019/12/23/spring-cloud-roadmap-and-hoxton-and-greenwich-maintenance-and-eol-announcements), the following modules have been removed from spring-cloud-netflix:
   - spring-cloud-netflix-archaius
@@ -43,8 +43,6 @@
   - `bus-env` is now `busenv`
   - `bus-refresh` is now `busrefresh`
   - `service-registry` is now `serviceregistry`
-
-- spring.cloud.gateway.global-filter.gateway-metrics.enabled=false new property
 
 # 2020.0.0-M3
 

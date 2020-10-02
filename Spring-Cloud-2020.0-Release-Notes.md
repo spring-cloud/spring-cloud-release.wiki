@@ -1,6 +1,6 @@
 # Backwards incompatible changes
 
-- As announced, the following modules have been removed from spring-cloud-netflix:
+- As [announced](https://spring.io/blog/2019/12/23/spring-cloud-roadmap-and-hoxton-and-greenwich-maintenance-and-eol-announcements), the following modules have been removed from spring-cloud-netflix:
   - spring-cloud-netflix-archaius
   - spring-cloud-netflix-concurrency-limits
   - spring-cloud-netflix-core
@@ -107,4 +107,5 @@
  - Spring Cloud Zookeeper `3.0.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/28?closed=1))
  - Spring Cloud Commons `3.0.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/72?closed=1))
  - Spring Cloud Openfeign `3.0.0.M1` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/23?closed=1))
+
 

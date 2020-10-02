@@ -22,16 +22,24 @@
   - spring-cloud-starter-netflix-turbine-stream
   - spring-cloud-starter-netflix-zuul
 
+- Bootstrap, provided by spring-cloud-commons, is no longer enabled by default. If your project requires it, it can be re-enabled by properties or by a new starter.
+  - To re-enable by properties set `spring.cloud.bootstrap.enabled=true` or `spring.config.use-legacy-processing=true`. These need to be set as an environment variable, java system property or a command line argument.
+  - The other option is to include the new `spring-cloud-starter-bootstrap`.
 
-- Bootstrap is no longer enabled by default
-  - TODO: how to re-enable
-- TODO: describe new Spring Boot spring.config.import=configserver:
-- TODO: describe new Spring Boot spring.config.import=zookeeper:
-- Previously the property to disable the Spring Cloud Config Client Health Indicator was `health.config.enabled=false`. It is now `management.health.config.enabled=false`.
-  - TODO: describe previous behavior and new.
-- The `spring-cloud-gateway-core` modules was moved to `spring-cloud-gateway-server`.
+- Support has been added for the new Spring Boot `spring.config.import` syntax for Config Server, Consul, Zookeeper and Vault. The existing properties to configure the different services are still supported but need to be put in `application.properties` or `application.yml`.
+  - `spring.config.import=configserver:`
+  - `spring.config.import=consul:`
+  - `spring.config.import=zookeeper:`
+  - `spring.config.import=vault:`
+  
+- Previously the property to disable the Spring Cloud Config Client Health Indicator was `health.config.enabled=false`. It is now `management.health.config.enabled=false` following the Spring Boot convention.
+
+- The `spring-cloud-gateway-core` module was moved to `spring-cloud-gateway-server`. If you are using `spring-cloud-gateway-starter` this will not be an issue.
+
 - spring-cloud-bus moves to spring-cloud-function
+
 - actuator endpoints with dashes changed (bus-* -> bus*)
+
 - spring.cloud.gateway.global-filter.gateway-metrics.enabled=false new property
 
 # 2020.0.0-M3

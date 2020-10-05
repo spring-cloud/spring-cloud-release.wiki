@@ -44,6 +44,12 @@
   - `bus-refresh` is now `busrefresh`
   - `service-registry` is now `serviceregistry`
 
+## Spring Cloud Kubernetes
+### Alternative Kubernetes Client
+* Some classes from spring-cloud-kubernetes-core have been moved to spring-cloud-kubernetes-commons [PR 649](https://github.com/spring-cloud/spring-cloud-kubernetes/pull/649)
+* Classes related to event based and polling configuration change listeners have now been split up [PR 644](https://github.com/spring-cloud/spring-cloud-kubernetes/pull/644)
+
+
 # 2020.0.0-M3
 
 [All Issues](https://github.com/orgs/spring-cloud/projects/42)

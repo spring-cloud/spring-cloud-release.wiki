@@ -47,6 +47,8 @@
 ## Spring Cloud Kubernetes
 ### Alternative Kubernetes Client
 * Some classes from spring-cloud-kubernetes-core have been moved to spring-cloud-kubernetes-commons [PR 649](https://github.com/spring-cloud/spring-cloud-kubernetes/pull/649)
+
+### Configuration Change Listener
 * Classes related to event based and polling configuration change listeners have now been split up [PR 644](https://github.com/spring-cloud/spring-cloud-kubernetes/pull/644)
 
 

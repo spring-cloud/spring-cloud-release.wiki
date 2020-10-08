@@ -12,9 +12,9 @@ See https://projects.spring.io/spring-cloud[projects.spring.io/spring-cloud] for
 
 == Release Notes
 
-See the following release notes for upgrade instructions and "new and noteworthy" features:
+See the following release notes for upgrade instructions and "new and noteworthy" features (newer release trains first):
 
-- link:Spring-Cloud-Hoxton-Release-Notes[Hoxton]
 - link:Spring-Cloud-2020.0-Release-Notes[2020.0 (code name: ilford)]
+- link:Spring-Cloud-Hoxton-Release-Notes[Hoxton]
 
 https://github.com/spring-projects/spring-cloud/wiki#release-notes[Previous release notes]

@@ -15,3 +15,5 @@ See https://projects.spring.io/spring-cloud[projects.spring.io/spring-cloud] for
 See the following release notes for upgrade instructions and "new and noteworthy" features:
 
 - link:Spring-Cloud-2020.0-Release-Notes[2020.0 (code name: ilford)]
+
+https://github.com/spring-projects/spring-cloud/wiki#release-notes[Previous release notes]

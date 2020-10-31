@@ -39,6 +39,8 @@
 
 - The implementation of spring-cloud-bus was migrated to use spring-cloud-function instead of the legacy annotation-driven model. This should have minimal effect on users.
 
+- `spring-cloud-stream` is now an optional dependency of `spring-cloud-bus`. If you are using a binder other than rabbitmq or kafka you will need to inclue the new `spring-cloud-starter-bus-stream`.
+
 - Actuator endpoints with invalid characters (dashes) have been update to remove them:
   - `bus-env` is now `busenv`
   - `bus-refresh` is now `busrefresh`

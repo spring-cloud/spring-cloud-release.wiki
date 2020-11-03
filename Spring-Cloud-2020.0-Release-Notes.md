@@ -46,6 +46,8 @@
   - `bus-refresh` is now `busrefresh`
   - `service-registry` is now `serviceregistry`
 
+- In Spring Cloud Config, the endpoints from the resource API that used the `useDefaultLabel` query parameter have [been removed](https://github.com/spring-cloud/spring-cloud-config/issues/1643).
+
 ## Spring Cloud Kubernetes
 ### Alternative Kubernetes Client
 * Some classes from spring-cloud-kubernetes-core have been moved to spring-cloud-kubernetes-commons [PR 649](https://github.com/spring-cloud/spring-cloud-kubernetes/pull/649)

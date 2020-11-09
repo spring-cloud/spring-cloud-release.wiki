@@ -1,3 +1,27 @@
+
+
+
+# Hoxton.SR9
+
+2020-11-09
+
+ - Spring Cloud Starter Build `Hoxton.SR9` 
+ - Spring Cloud Aws `2.2.5.RELEASE` 
+ - Spring Cloud Vault `2.2.6.RELEASE` 
+ - Spring Cloud Sleuth `2.2.6.RELEASE` 
+ - Spring Cloud Contract `2.2.5.RELEASE` 
+ - Spring Cloud Kubernetes `1.1.7.RELEASE` 
+ - Spring Cloud Config `2.2.6.RELEASE` 
+ - Spring Cloud Openfeign `2.2.6.RELEASE` 
+ - Spring Cloud Commons `2.2.6.RELEASE` 
+ - Spring Cloud Zookeeper `2.2.4.RELEASE` 
+ - Spring Cloud Consul `2.2.5.RELEASE` 
+ - Spring Cloud Gcp `1.2.6.RELEASE` 
+ - Spring Cloud Netflix `2.2.6.RELEASE` 
+ - Spring Cloud Gateway `2.2.6.RELEASE` 
+ - Spring Cloud Cli `2.2.3.RELEASE` 
+
+
 # Hoxton.SR8
 
 2020-08-28

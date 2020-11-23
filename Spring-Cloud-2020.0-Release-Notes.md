@@ -84,10 +84,12 @@ Tests have been added to ensure such separation.
 
 #### Package moving
 
+* `org.springframework.cloud.sleuth.api` -> `org.springframework.cloud.sleuth`
 * `org.springframework.cloud.sleuth.brave.autoconfig` -> `org.springframework.cloud.sleuth.autoconfig.brave`
 * `org.springframework.cloud.sleuth.otel.autoconfig` -> `org.springframework.cloud.sleuth.autoconfig.otel`
 * `org.springframework.cloud.sleuth` -> `org.springframework.cloud.sleuth`
 * Instrumentation: `org.springframework.cloud.sleuth.annotation` -> `org.springframework.cloud.sleuth.instrument.annotation`
+* All the autoconfiguration classes were moved under `org.springframework.cloud/sleuth.autoconfig` package
 
 #### Global class modifications
 
@@ -96,6 +98,10 @@ Tests have been added to ensure such separation.
 #### Classes
 
 * `RateLimitingSampler` constructor changed
+* Merged a lot of auto configuration classes into one (e.g. `BraveAutoConfiguration` now imports various other configurations)
+* Renamed `TraceBraveAutoConfiguration` to `BraveAutoConfiguration`
+* Renamed `TraceOtelAutoConfiguration` to `OtelAutoConfiguration`
+* Removed all `NoOp` implementations of the API
 
 To see the whole list check [this Github page](https://github.com/spring-cloud/spring-cloud-sleuth/issues?q=label%3A%22breaking+change%22+is%3Aclosed) and search for `3.0.0` milestones.
 

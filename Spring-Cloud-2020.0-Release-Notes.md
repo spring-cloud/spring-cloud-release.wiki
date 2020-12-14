@@ -49,8 +49,20 @@
 - In Spring Cloud Config, the endpoints from the resource API that used the `useDefaultLabel` query parameter have [been removed](https://github.com/spring-cloud/spring-cloud-config/issues/1643).
 
 ## Spring Cloud Kubernetes
-### Alternative Kubernetes Client
-* Some classes from spring-cloud-kubernetes-core have been moved to spring-cloud-kubernetes-commons [PR 649](https://github.com/spring-cloud/spring-cloud-kubernetes/pull/649)
+
+### Code Refactoring
+* Code that was not dependent on any Kubernetes client was moved into a module name `spring-cloud-kubernetes-commons`
+* Packages were renamed to be Fabric8 specific.  Any package that began with `org.springframework.cloud.kuberentes` has been renamed too `org.springframework.cloud.kubernetes.fabric8`
+
+### Kubernetes Client Implementations
+* There are alternate implementations for much of the functionality in Spring Cloud Kubernetes using the [Kubernetes Java Client](https://github.com/kubernetes-client/java).
+
+| Functionality      | Starter |
+| ---------------- | --------------- |
+| Kubernetes Detection      | spring-cloud-kubernetes-client       |
+| Configuration   | spring-cloud-starter-kubernetes-client-config        |
+| Discovery   | spring-cloud-starter-kubernetes-client-all        |
+
 
 ### Configuration Change Listener
 * Classes related to event based and polling configuration change listeners have now been split up [PR 644](https://github.com/spring-cloud/spring-cloud-kubernetes/pull/644)

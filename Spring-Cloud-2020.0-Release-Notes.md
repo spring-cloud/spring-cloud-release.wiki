@@ -65,8 +65,14 @@ Most notable breaking changes:
 
 OpenTelemetry was unable to provide a reliable GA date of their modules. We've decided to remove OpenTelemetry support from Spring Cloud Sleuth and move it to incubator https://github.com/spring-cloud-incubator/spring-cloud-sleuth-otel/ . If you want to continue using OpenTelemetry with Spring Cloud Sleuth you need to add the Spring repositories, the `spring-cloud-sleuth-otel-dependencies` BOM and `spring-cloud-sleuth-otel-autoconfigure` dependency.
 
+We have released a `1.0.0-M1` of Spring Cloud Sleuth OTel that is compatible with the `2020.0.0-RC1` release train.
+
 .Maven
 ```xml
+ <properties>
+   <spring-cloud-sleuth-otel.version>1.0.0-M1</spring-cloud-sleuth-otel.version>
+ </properties>
+
  <dependencyManagement>
 		<dependencies>
 			<dependency>
@@ -129,6 +135,10 @@ OpenTelemetry was unable to provide a reliable GA date of their modules. We've d
 
 .Gradle
 ```
+ext {
+  springCloudSleuthOtelVersion = "1.0.0-M1"
+}
+
 dependencyManagement {
     imports {
         mavenBom "org.springframework.cloud:spring-cloud-dependencies:${releaseTrainVersion}"

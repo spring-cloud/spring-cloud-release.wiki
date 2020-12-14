@@ -55,6 +55,16 @@
 ### Configuration Change Listener
 * Classes related to event based and polling configuration change listeners have now been split up [PR 644](https://github.com/spring-cloud/spring-cloud-kubernetes/pull/644)
 
+### Renamed Starters
+
+| Old Starter      | Renamed Starter |
+| ---------------- | --------------- |
+| spring-cloud-starter-kubernetes      | spring-cloud-kubernetes-fabric8       |
+| spring-cloud-starter-kubernetes-config   | spring-cloud-starter-kubernetes-fabric8-config        |
+| spring-cloud-starter-kubernetes-all   | spring-cloud-starter-kubernetes-fabric8-all        |
+| spring-cloud-starter-kubernetes-loadbalancer   | spring-cloud-starter-kubernetes-fabric8-loadbalancer        |
+
+
 ## Spring Cloud Sleuth
 
 Most notable breaking changes:

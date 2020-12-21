@@ -61,7 +61,10 @@
 | ---------------- | --------------- |
 | Kubernetes Detection      | spring-cloud-kubernetes-client       |
 | Configuration   | spring-cloud-starter-kubernetes-client-config        |
+| Loadbalancer   | spring-cloud-starter-kubernetes-client-loadbalancer        |
 | Discovery   | spring-cloud-starter-kubernetes-client-all        |
+
+NOTE:  When using the new Informer based DiscoveryClient you must give cluster wide permissions to the app due to [a bug in the Kubernetes Java Client](https://github.com/kubernetes-client/java/pull/1409)
 
 
 ### Configuration Change Listener

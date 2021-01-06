@@ -15,9 +15,10 @@ The following Spring Cloud releases are available:
 ### Supported Releases
 2020.0 (code name `Ilford`) is major release that was released in December 2020 following Spring Framework 5.3 and Spring Boot 2.4. Hoxton was released in November 2019 and will be actively maintained until June 30, 2021 (Supporting the Spring Boot 2.2.x and 2.3.x lines. Hoxton.SR5 added support for Spring Boot 2.3.x). If critical bugs or security issues arise after that period, they will be patched until December 31, 2021.
 
-Greenwich was released in January 2019 (Supporting the Spring Boot 2.1.x line). Regular support for Greenwich will end on January 31, 2020. If critical bugs or security issues arise after that period, they will be patched until December 31, 2020.
-
 ### End of Life Releases
+
+Greenwich was released in January 2019 (Supporting the Spring Boot 2.1.x line). Support for Greenwich ended (EOL) on December 31, 2020.
+
 Finchley was released in June 2018 and entered EOL on August 1, 2019 (supporting the Spring Boot 2.0.x line).
 
 Edgware was released in November 2017 and is the last in the line supporting Spring Boot 1.x. It [entered EOL](https://spring.io/blog/2018/07/30/spring-cloud-edgware-eol-aug-1st-2019) on August 1 2019. Dalston, Camden, Brixton, and Angel are all EOL.

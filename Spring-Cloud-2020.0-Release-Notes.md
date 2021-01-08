@@ -1,6 +1,6 @@
 # Known Issues
 
-Spring Cloud Config [3.0.1](https://github.com/spring-cloud/spring-cloud-config/milestone/85?closed=1) has been released to fix the above issues. Until 2020.0.1 has been released, to use the new version, set the following in your pom.xml
+Spring Cloud Config [3.0.1](https://github.com/spring-cloud/spring-cloud-config/milestone/85?closed=1) has been released to fix the issues below. Until 2020.0.1 has been released, to use the new version, set the following in your pom.xml:
 ```xml
 <dependencyManagement>
 	<dependencies>

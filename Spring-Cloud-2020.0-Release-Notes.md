@@ -69,6 +69,7 @@ Spring Cloud Config [3.0.1](https://github.com/spring-cloud/spring-cloud-config/
   - `service-registry` is now `serviceregistry`
 
 - In Spring Cloud Config, the endpoints from the resource API that used the `useDefaultLabel` query parameter have [been removed](https://github.com/spring-cloud/spring-cloud-config/issues/1643).
+- As [announced](https://spring.io/blog/2020/04/17/spring-cloud-2020-0-0-m1-released) Spring Cloud GCP is no longer part of the Spring Cloud release train
 
 ## Spring Cloud Kubernetes
 

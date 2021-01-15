@@ -54,7 +54,9 @@ Spring Cloud Config [3.0.1](https://github.com/spring-cloud/spring-cloud-config/
   - `spring.config.import=consul:`
   - `spring.config.import=zookeeper:`
   - `spring.config.import=vault:`
-  
+
+- Spring Cloud Consul removed the old tags-as-metadata functionality [issue](https://github.com/spring-cloud/spring-cloud-consul/issues/630)  
+
 - Previously the property to disable the Spring Cloud Config Client Health Indicator was `health.config.enabled=false`. It is now `management.health.config.enabled=false` following the Spring Boot convention.
 
 - The `spring-cloud-gateway-core` module was moved to `spring-cloud-gateway-server`. If you are using `spring-cloud-gateway-starter` this will not be an issue.

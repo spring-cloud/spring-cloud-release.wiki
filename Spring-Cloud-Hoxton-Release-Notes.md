@@ -5,6 +5,8 @@
 
 2021-02-11
 
+See all of the included issues and pull requests at the [GitHub project](https://github.com/orgs/spring-cloud/projects/47). Hoxton.SR10 is compatible with Spring Boot 2.3.x and 2.2.x.
+
  - Spring Cloud Gateway `2.2.7.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/44?closed=1))
  - Spring Cloud Starter Build `Hoxton.SR10` 
  - Spring Cloud Aws `2.2.6.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-aws/milestone/36?closed=1))
@@ -22,6 +24,8 @@
 
 
 # Hoxton.SR9
+
+See all of the included issues and pull requests at the [GitHub project](https://github.com/orgs/spring-cloud/projects/45). Hoxton.SR10 is compatible with Spring Boot 2.3.x and 2.2.x.
 
 2020-11-09
 

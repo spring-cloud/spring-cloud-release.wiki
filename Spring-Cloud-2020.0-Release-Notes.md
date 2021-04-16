@@ -88,7 +88,7 @@ NOTE:  When using the new Informer based DiscoveryClient you must give cluster w
 
 | Old Starter      | Renamed Starter |
 | ---------------- | --------------- |
-| spring-cloud-starter-kubernetes      | spring-cloud-kubernetes-fabric8       |
+| spring-cloud-starter-kubernetes      | spring-cloud-starter-kubernetes-fabric8       |
 | spring-cloud-starter-kubernetes-config   | spring-cloud-starter-kubernetes-fabric8-config        |
 | spring-cloud-starter-kubernetes-all   | spring-cloud-starter-kubernetes-fabric8-all        |
 | spring-cloud-starter-kubernetes-loadbalancer   | spring-cloud-starter-kubernetes-fabric8-loadbalancer        |

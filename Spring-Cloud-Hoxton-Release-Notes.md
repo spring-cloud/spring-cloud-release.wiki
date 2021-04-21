@@ -1,6 +1,29 @@
 
 
 
+
+
+# Hoxton.SR11
+
+2021-04-21
+
+ - Spring Cloud Consul `2.2.7.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/55?closed=1))
+ - Spring Cloud Gcp `1.2.8.RELEASE` 
+ - Spring Cloud Sleuth `2.2.8.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/89?closed=1))
+ - Spring Cloud Bus `2.2.4.RELEASE` 
+ - Spring Cloud Circuitbreaker `1.0.5.RELEASE` 
+ - Spring Cloud Netflix `2.2.8.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/101?closed=1))
+ - Spring Cloud Security `2.2.5.RELEASE` 
+ - Spring Cloud Gateway `2.2.8.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/50?closed=1))
+ - Spring Cloud Starter Build `Hoxton.SR11` 
+ - Spring Cloud Config `2.2.8.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/90?closed=1))
+ - Spring Cloud Zookeeper `2.2.5.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/35?closed=1))
+ - Spring Cloud Commons `2.2.8.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/88?closed=1))
+ - Spring Cloud Kubernetes `1.1.9.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/23?closed=1))
+ - Spring Cloud Openfeign `2.2.8.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/35?closed=1))
+ - Spring Cloud Contract `2.2.7.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/76?closed=1))
+
+
 # Hoxton.SR10
 
 2021-02-11

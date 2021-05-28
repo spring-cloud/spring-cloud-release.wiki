@@ -1,4 +1,74 @@
-# Known Issues
+# 2020.0.3
+
+2021-05-28
+
+ - Spring Cloud Cloudfoundry `3.0.2` 
+ - Spring Cloud Config `3.0.4` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/89?closed=1))
+ - Spring Cloud Contract `3.0.3` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/77?closed=1))
+ - Spring Cloud Consul `3.0.3` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/57?closed=1))
+ - Spring Cloud Gateway `3.0.3` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/51?closed=1))
+ - Spring Cloud Netflix `3.0.3` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/102?closed=1))
+ - Spring Cloud Vault `3.0.3` 
+ - Spring Cloud Kubernetes `2.0.3` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/31?closed=1))
+ - Spring Cloud Circuitbreaker `2.0.2` 
+ - Spring Cloud Bus `3.0.3` 
+ - Spring Cloud Cli `3.0.3` 
+ - Spring Cloud Zookeeper `3.0.3` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/37?closed=1))
+ - Spring Cloud Sleuth `3.0.3` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/90?closed=1))
+ - Spring Cloud Starter Build `2020.0.3` 
+ - Spring Cloud Task `2.3.2` 
+ - Spring Cloud Commons `3.0.3` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/89?closed=1))
+ - Spring Cloud Openfeign `3.0.3` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/36?closed=1))
+
+
+# 2020.0.2
+
+[All Issues](https://github.com/orgs/spring-cloud/projects/53)
+
+2021-03-17
+
+ - Spring Cloud Cloudfoundry `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-cloudfoundry/milestone/16?closed=1))
+ - Spring Cloud Commons `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/87?closed=1))
+ - Spring Cloud Config `3.0.3` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/88?closed=1))
+ - Spring Cloud Contract `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/75?closed=1))
+ - Spring Cloud Consul `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/56?closed=1))
+ - Spring Cloud Gateway `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/49?closed=1))
+ - Spring Cloud Netflix `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/100?closed=1))
+ - Spring Cloud Circuitbreaker `2.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-circuitbreaker/milestone/8?closed=1))
+ - Spring Cloud Zookeeper `3.0.2` 
+ - Spring Cloud Kubernetes `2.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/30?closed=1))
+ - Spring Cloud Vault `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/47?closed=1))
+ - Spring Cloud Task `2.3.1` 
+ - Spring Cloud Sleuth `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/88?closed=1))
+ - Spring Cloud Bus `3.0.2` 
+ - Spring Cloud Cli `3.0.2` 
+ - Spring Cloud Starter Build `2020.0.2` 
+ - Spring Cloud Openfeign `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/34?closed=1))
+
+# 2020.0.1
+
+[All Issues](https://github.com/orgs/spring-cloud/projects/52)
+
+2021-01-27
+
+ - Spring Cloud Openfeign `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/33?closed=1))
+ - Spring Cloud Config `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/87?closed=1))
+ - Spring Cloud Commons `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/86?closed=1))
+ - Spring Cloud Contract `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/74?closed=1))
+ - Spring Cloud Consul `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/54?closed=1))
+ - Spring Cloud Gateway `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/48?closed=1))
+ - Spring Cloud Netflix `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/99?closed=1))
+ - Spring Cloud Zookeeper `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/34?closed=1))
+ - Spring Cloud Vault `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/46?closed=1))
+ - Spring Cloud Kubernetes `2.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/29?closed=1))
+ - Spring Cloud Sleuth `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/87?closed=1))
+ - Spring Cloud Bus `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-bus/milestone/47?closed=1))
+ - Spring Cloud Cli `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-cli/milestone/24?closed=1))
+ - Spring Cloud Starter Build `2020.0.1` 
+
+# 2020.0.0
+
+## Known Issues
 
 - 2020.0.0 Spring Cloud Consul: Retry support has not been added yet using `spring.config.import=consul:`. Follow the [issue here](https://github.com/spring-cloud/spring-cloud-consul/issues/703). The workaround is to use the old bootstrap style by including `spring-cloud-starter-bootstrap`.
 
@@ -9,7 +79,7 @@ Spring Cloud Config [3.0.1](https://github.com/spring-cloud/spring-cloud-config/
 - 2020.0.0 Spring Cloud Config: using `spring.config.import` value of `spring.profiles.active` not being used. Follow the issue and see workarounds [here](https://github.com/spring-cloud/spring-cloud-config/issues/1777).
 - 2020.0.0 Spring Cloud Config: Multi-document YAML and properties files from config server have the same property source name which leads to a missing property source. Follow the issue [here](https://github.com/spring-cloud/spring-cloud-config/issues/1778).
 
-# Breaking changes
+## Breaking changes
 
 - As [announced](https://spring.io/blog/2019/12/23/spring-cloud-roadmap-and-hoxton-and-greenwich-maintenance-and-eol-announcements), the following modules have been removed from spring-cloud-netflix:
   - spring-cloud-netflix-archaius
@@ -62,13 +132,13 @@ Spring Cloud Config [3.0.1](https://github.com/spring-cloud/spring-cloud-config/
 - In Spring Cloud Config, the endpoints from the resource API that used the `useDefaultLabel` query parameter have [been removed](https://github.com/spring-cloud/spring-cloud-config/issues/1643).
 - As [announced](https://spring.io/blog/2020/04/17/spring-cloud-2020-0-0-m1-released) Spring Cloud GCP is no longer part of the Spring Cloud release train
 
-## Spring Cloud Kubernetes
+### Spring Cloud Kubernetes
 
-### Code Refactoring
+#### Code Refactoring
 * Code that was not dependent on any Kubernetes client was moved into a module name `spring-cloud-kubernetes-commons`
 * Packages were renamed to be Fabric8 specific.  Any package that began with `org.springframework.cloud.kuberentes` has been renamed too `org.springframework.cloud.kubernetes.fabric8`
 
-### Kubernetes Client Implementations
+#### Kubernetes Client Implementations
 * There are alternate implementations for much of the functionality in Spring Cloud Kubernetes using the [Kubernetes Java Client](https://github.com/kubernetes-client/java).
 
 | Functionality      | Starter |
@@ -81,10 +151,10 @@ Spring Cloud Config [3.0.1](https://github.com/spring-cloud/spring-cloud-config/
 NOTE:  When using the new Informer based DiscoveryClient you must give cluster wide permissions to the app due to [a bug in the Kubernetes Java Client](https://github.com/kubernetes-client/java/pull/1409)
 
 
-### Configuration Change Listener
+#### Configuration Change Listener
 * Classes related to event based and polling configuration change listeners have now been split up [PR 644](https://github.com/spring-cloud/spring-cloud-kubernetes/pull/644)
 
-### Renamed Starters
+#### Renamed Starters
 
 | Old Starter      | Renamed Starter |
 | ---------------- | --------------- |
@@ -94,13 +164,13 @@ NOTE:  When using the new Informer based DiscoveryClient you must give cluster w
 | spring-cloud-starter-kubernetes-loadbalancer   | spring-cloud-starter-kubernetes-fabric8-loadbalancer        |
 
 
-## Spring Cloud Sleuth
+### Spring Cloud Sleuth
 
 Most notable breaking changes:
 
-### `3.0.0-RC1`
+#### `3.0.0-RC1`
 
-#### Moving OpenTelemetry support to incubator
+##### Moving OpenTelemetry support to incubator
 
 OpenTelemetry was unable to provide a reliable GA date of their modules. We've decided to remove OpenTelemetry support from Spring Cloud Sleuth and move it to incubator https://github.com/spring-cloud-incubator/spring-cloud-sleuth-otel/ . If you want to continue using OpenTelemetry with Spring Cloud Sleuth you need to add the Spring repositories, the `spring-cloud-sleuth-otel-dependencies` BOM and `spring-cloud-sleuth-otel-autoconfigure` dependency.
 
@@ -206,9 +276,9 @@ repositories {
 }
 ```
 
-### `3.0.0-M6`
+#### `3.0.0-M6`
 
-#### Modules
+##### Modules
 
 * New modules: `spring-cloud-sleuth-autoconfigure`, `spring-cloud-sleuth-api`, `spring-cloud-sleuth-instrumentation`
   `spring-cloud-sleuth-core` removed and changed to `spring-cloud-sleuth-instrumentation` & `spring-cloud-sleuth-api`
@@ -217,7 +287,7 @@ repositories {
 * Except for the tests, `spring-cloud-sleuth-autoconfigure` is the only module that can have access to `@Configuration`, `@ConfiguraationProperties` classes.
 Tests have been added to ensure such separation.
 
-#### Package moving
+##### Package moving
 
 * `org.springframework.cloud.sleuth.api` -> `org.springframework.cloud.sleuth`
 * `org.springframework.cloud.sleuth.brave.autoconfig` -> `org.springframework.cloud.sleuth.autoconfig.brave`
@@ -226,11 +296,11 @@ Tests have been added to ensure such separation.
 * Instrumentation: `org.springframework.cloud.sleuth.annotation` -> `org.springframework.cloud.sleuth.instrument.annotation`
 * All the autoconfiguration classes were moved under `org.springframework.cloud/sleuth.autoconfig` package
 
-#### Global class modifications
+##### Global class modifications
 
 * Any class registered as a bean is now public
 
-#### Classes
+##### Classes
 
 * `RateLimitingSampler` constructor changed
 * Merged a lot of auto configuration classes into one (e.g. `BraveAutoConfiguration` now imports various other configurations)
@@ -242,7 +312,7 @@ To see the whole list check [this Github page](https://github.com/spring-cloud/s
 
 You can also check the [Sleuth 3.0.0 migration guide](https://github.com/spring-cloud/spring-cloud-sleuth/wiki/Spring-Cloud-Sleuth-3.0-Migration-Guide).
 
-### Up till `3.0.0-M5`
+#### Up till `3.0.0-M5`
 
 * Introduces abstraction over tracers [PR 1757](https://github.com/spring-cloud/spring-cloud-sleuth/pull/1757)
   * You can use Spring Cloud Sleuth's abstraction over Span's lifecycle [Check the docs](https://docs.spring.io/spring-cloud-sleuth/docs/3.0.x-SNAPSHOT/reference/html/using.html#using)
@@ -253,82 +323,6 @@ You can also check the [Sleuth 3.0.0 migration guide](https://github.com/spring-
 * Enable reactor manual instrumentation when in gateway breaking change enhancement [Issue 1710](https://github.com/spring-cloud/spring-cloud-sleuth/issues/1710)
 * Remove the legacy Sleuth keys, span naming breaking change [Issue 1564](https://github.com/spring-cloud/spring-cloud-sleuth/issues/1564)
 * Remove the legacy MDC entries and remain with the Brave MDC ones only breaking change enhancement [Issue 1221](https://github.com/spring-cloud/spring-cloud-sleuth/issues/1221)
-
-
-
-
-# 2020.0.2
-
-[All Issues](https://github.com/orgs/spring-cloud/projects/53)
-
-2021-03-17
-
- - Spring Cloud Cloudfoundry `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-cloudfoundry/milestone/16?closed=1))
- - Spring Cloud Commons `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/87?closed=1))
- - Spring Cloud Config `3.0.3` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/88?closed=1))
- - Spring Cloud Contract `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/75?closed=1))
- - Spring Cloud Consul `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/56?closed=1))
- - Spring Cloud Gateway `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/49?closed=1))
- - Spring Cloud Netflix `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/100?closed=1))
- - Spring Cloud Circuitbreaker `2.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-circuitbreaker/milestone/8?closed=1))
- - Spring Cloud Zookeeper `3.0.2` 
- - Spring Cloud Kubernetes `2.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/30?closed=1))
- - Spring Cloud Vault `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/47?closed=1))
- - Spring Cloud Task `2.3.1` 
- - Spring Cloud Sleuth `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/88?closed=1))
- - Spring Cloud Bus `3.0.2` 
- - Spring Cloud Cli `3.0.2` 
- - Spring Cloud Starter Build `2020.0.2` 
- - Spring Cloud Openfeign `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/34?closed=1))
-
-
-# 2020.0.1
-
-[All Issues](https://github.com/orgs/spring-cloud/projects/52)
-
-2021-01-27
-
- - Spring Cloud Openfeign `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/33?closed=1))
- - Spring Cloud Config `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/87?closed=1))
- - Spring Cloud Commons `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/86?closed=1))
- - Spring Cloud Contract `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/74?closed=1))
- - Spring Cloud Consul `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/54?closed=1))
- - Spring Cloud Gateway `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/48?closed=1))
- - Spring Cloud Netflix `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/99?closed=1))
- - Spring Cloud Zookeeper `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/34?closed=1))
- - Spring Cloud Vault `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/46?closed=1))
- - Spring Cloud Kubernetes `2.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/29?closed=1))
- - Spring Cloud Sleuth `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/87?closed=1))
- - Spring Cloud Bus `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-bus/milestone/47?closed=1))
- - Spring Cloud Cli `3.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-cli/milestone/24?closed=1))
- - Spring Cloud Starter Build `2020.0.1` 
-
-
-# 2020.0.0
-
-[All Issues](https://github.com/orgs/spring-cloud/projects/51)
-
-2020-12-22
-
- - Spring Cloud Commons `3.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/85?closed=1))
- - Spring Cloud Openfeign `3.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/32?closed=1))
- - Spring Cloud Cloudfoundry `3.0.0` 
- - Spring Cloud Contract `3.0.0` 
- - Spring Cloud Netflix `3.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/98?closed=1))
- - Spring Cloud Consul `3.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/53?closed=1))
- - Spring Cloud Config `3.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/84?closed=1))
- - Spring Cloud Gateway `3.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/47?closed=1))
- - Spring Cloud Zookeeper `3.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/33?closed=1))
- - Spring Cloud Circuitbreaker `2.0.0` 
- - Spring Cloud Vault `3.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/45?closed=1))
- - Spring Cloud Kubernetes `2.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/28?closed=1))
- - Spring Cloud Bus `3.0.0` 
- - Spring Cloud Cli `3.0.0` 
- - Spring Cloud Sleuth `3.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/86?closed=1))
- - Spring Cloud Starter Build `2020.0.0` 
-
-
-
 
 # 2020.0.0-RC1
 

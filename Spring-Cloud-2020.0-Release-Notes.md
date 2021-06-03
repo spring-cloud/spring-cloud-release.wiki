@@ -121,6 +121,8 @@ Spring Cloud Config [3.0.1](https://github.com/spring-cloud/spring-cloud-config/
 
 - Previously the property to disable the Spring Cloud Config Client Health Indicator was `health.config.enabled=false`. It is now `management.health.config.enabled=false` following the Spring Boot convention.
 
+- Spring Cloud Security was removed and code was moved to the individual Spring Cloud projects.
+
 - The `spring-cloud-gateway-core` module was moved to `spring-cloud-gateway-server`. If you are using `spring-cloud-gateway-starter` this will not be an issue.
 
 - The implementation of spring-cloud-bus was migrated to use spring-cloud-function instead of the legacy annotation-driven model. This should have minimal effect on users.

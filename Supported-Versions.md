@@ -10,7 +10,7 @@ The following Spring Cloud releases are available:
 
 ### Upcoming Releases
 
-2021.0 (code name Jubilee).
+2021.0 (code name Jubilee) will support Spring Boot 2.6.
 
 ### Supported Releases
 2020.0 (code name `Ilford`) is a major release that was released in December 2020 following Spring Framework 5.3 and Spring Boot 2.4. 2020.0.3 added support for Spring Boot 2.5 in addition to 2.4.

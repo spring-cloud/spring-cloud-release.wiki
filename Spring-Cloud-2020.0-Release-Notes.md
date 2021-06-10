@@ -24,6 +24,8 @@
  - Spring Cloud Openfeign `3.0.3` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/36?closed=1))
 
 
+This release makes it possible for all projects except for Spring Cloud Contract to use Spring Boot 2.5. Spring Boot 2.5 includes a major update of Groovy that can lead to various issues while using Spring Cloud Contract.
+
 # 2020.0.2
 
 [All Issues](https://github.com/orgs/spring-cloud/projects/53)

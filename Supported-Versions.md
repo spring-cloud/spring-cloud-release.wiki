@@ -15,7 +15,7 @@ The following Spring Cloud releases are available:
 ### Supported Releases
 2020.0 (code name `Ilford`) is a major release that was released in December 2020 following Spring Framework 5.3 and Spring Boot 2.4. 2020.0.3 added support for Spring Boot 2.5 in addition to 2.4.
 
-Hoxton was released in November 2019 and will be actively maintained until June 30, 2021 (Supporting the Spring Boot 2.2.x and 2.3.x lines. Hoxton.SR5 added support for Spring Boot 2.3.x). If critical bugs or security issues arise after that period, they will be patched until December 31, 2021.
+Hoxton was released in November 2019 and will be actively maintained until June 30, 2021 (Supporting the Spring Boot 2.2.x and 2.3.x lines. Hoxton.SR5 added support for Spring Boot 2.3.x). If critical bugs or security issues arise after that period, they will be patched until Feb 28, 2022.
 
 ### End of Life Releases
 

@@ -3,6 +3,24 @@
 
 
 
+
+
+# Hoxton.SR12
+
+2021-07-06
+
+ - Spring Cloud Contract `2.2.8.RELEASE` 
+ - Spring Cloud Netflix `2.2.9.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/103?closed=1))
+ - Spring Cloud Kubernetes `1.1.10.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/32?closed=1))
+ - Spring Cloud Consul `2.2.8.RELEASE` 
+ - Spring Cloud Circuitbreaker `1.0.6.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-circuitbreaker/milestone/10?closed=1))
+ - Spring Cloud Starter Build `Hoxton.SR12` 
+ - Spring Cloud Commons `2.2.9.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/91?closed=1))
+ - Spring Cloud Openfeign `2.2.9.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/37?closed=1))
+ - Spring Cloud Build `2.3.5.RELEASE` 
+ - Spring Cloud Gateway `2.2.9.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/52?closed=1))
+
+
 # Hoxton.SR11
 
 2021-04-21

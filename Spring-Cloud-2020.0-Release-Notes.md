@@ -143,7 +143,7 @@ Spring Cloud Config [3.0.1](https://github.com/spring-cloud/spring-cloud-config/
 
 #### Code Refactoring
 * Code that was not dependent on any Kubernetes client was moved into a module name `spring-cloud-kubernetes-commons`
-* Packages were renamed to be Fabric8 specific.  Any package that began with `org.springframework.cloud.kuberentes` has been renamed too `org.springframework.cloud.kubernetes.fabric8`
+* Packages were renamed to be Fabric8 specific.  Any package that began with `org.springframework.cloud.kubernetes` has been renamed too `org.springframework.cloud.kubernetes.fabric8`
 
 #### Kubernetes Client Implementations
 * There are alternate implementations for much of the functionality in Spring Cloud Kubernetes using the [Kubernetes Java Client](https://github.com/kubernetes-client/java).

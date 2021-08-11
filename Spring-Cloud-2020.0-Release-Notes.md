@@ -131,7 +131,7 @@ Spring Cloud Config [3.0.1](https://github.com/spring-cloud/spring-cloud-config/
 
 - `spring-cloud-stream` is now an optional dependency of `spring-cloud-bus`. If you are using a binder other than rabbitmq or kafka you will need to inclue the new `spring-cloud-starter-bus-stream`.
 
-- Actuator endpoints with invalid characters (dashes) have been update to remove them:
+- Actuator endpoints with invalid characters (dashes) have been updated to remove them:
   - `bus-env` is now `busenv`
   - `bus-refresh` is now `busrefresh`
   - `service-registry` is now `serviceregistry`

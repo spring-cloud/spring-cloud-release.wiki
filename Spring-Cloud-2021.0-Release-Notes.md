@@ -3,6 +3,8 @@
 
 # 2021.0.0-M2
 
+See the [project page](https://github.com/orgs/spring-cloud/projects/65) for all the issues and pull requests included in this release.
+
 2021-10-01
 
  - Spring Cloud Zookeeper `3.1.0-M2` 

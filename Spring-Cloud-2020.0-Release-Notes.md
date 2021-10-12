@@ -1,5 +1,8 @@
 # 2020.0.3
 
+## Breaking changes
+
+Actuator is no longer a required dependency of config server [1742](https://github.com/spring-cloud/spring-cloud-config/issues/1742)
 
 [All Issues](https://github.com/orgs/spring-cloud/projects/61)
 

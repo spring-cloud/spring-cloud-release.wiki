@@ -23,6 +23,10 @@
 
 # Hoxton.SR11
 
+## Breaking Changes
+
+Actuator is no longer a required dependency of config server [1742](https://github.com/spring-cloud/spring-cloud-config/issues/1742)
+
 2021-04-21
 
  - Spring Cloud Consul `2.2.7.RELEASE` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/55?closed=1))

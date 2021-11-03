@@ -10,6 +10,7 @@ The following Spring Cloud releases are available:
 
 ### Upcoming Releases
 
+2022.0 (code name Kilburn) will support Spring Boot 3.0.
 2021.0 (code name Jubilee) will support Spring Boot 2.6.
 
 ### Supported Releases

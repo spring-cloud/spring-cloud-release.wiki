@@ -1,7 +1,5 @@
 # 2020.0.4
 
-## Breaking changes
-
 [All Issues](https://github.com/orgs/spring-cloud/projects/64)
 
 2021-09-22

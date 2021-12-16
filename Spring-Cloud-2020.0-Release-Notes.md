@@ -3,6 +3,8 @@
 
 # 2020.0.5
 
+[All Issues](https://github.com/orgs/spring-cloud/projects/66)
+
 2021-12-16
 
  - Spring Cloud Netflix `3.0.5` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/107?closed=1))

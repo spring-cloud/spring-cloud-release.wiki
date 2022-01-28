@@ -11,6 +11,8 @@
   * `spring.config.use-legacy-processing=true` no longer enables bootstrap because of changes in Spring Boot 3.0. Please use `spring.cloud.bootstrap.enabled=true`.
 * Spring Cloud Sleuth
   * This project has been removed from the release train. The core of this project has moved to https://micrometer.io/docs/tracing[Micrometer Tracing] project and the instrumentations will be moved to https://micrometer.io/[Micrometer] and all respective projects (no longer all instrumentations will be done in a single repository.
+* Spring Cloud Kubernetes
+  * In versions prior to 3.0.0-M1, Kubernetes awareness was implemented using `spring.cloud.kubernetes.enabled` property. This property was removed and is un-supported. Instead, we use Spring Boot API: [ConditionalOnCloudPlatform](https://docs.spring.io/spring-boot/docs/current/api/org/springframework/boot/autoconfigure/condition/ConditionalOnCloudPlatform.html). If it is needed to explicitly enable or disable this awareness, use `spring.main.cloud-platform=NONE/KUBERNETES`.
 
 
 # 2022.0.0-M1

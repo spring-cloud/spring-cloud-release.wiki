@@ -1,3 +1,24 @@
+
+
+
+# 2021.0.1
+
+2022-02-17
+
+ - Spring Cloud Config `3.1.1` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/97?closed=1))
+ - Spring Cloud Zookeeper `3.1.1` 
+ - Spring Cloud Circuitbreaker `2.1.1` ([issues](https://github.com/spring-cloud/spring-cloud-circuitbreaker/milestone/12?closed=1))
+ - Spring Cloud Kubernetes `2.1.1` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/39?closed=1))
+ - Spring Cloud Commons `3.1.1` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/97?closed=1))
+ - Spring Cloud Sleuth `3.1.1` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/98?closed=1))
+ - Spring Cloud Contract `3.1.1` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/84?closed=1))
+ - Spring Cloud Task `2.4.1` 
+ - Spring Cloud Gateway `3.1.1` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/63?closed=1))
+ - Spring Cloud Openfeign `3.1.1` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/48?closed=1))
+ - Spring Cloud Starter Build `2021.0.1` 
+ - Spring Cloud Netflix `3.1.1` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/106?closed=1))
+
+
 # 2021.0.0
 
 See the [project page](https://github.com/orgs/spring-cloud/projects/59) for all the issues and pull requests included in this release.
@@ -90,5 +111,4 @@ See the [project page](https://github.com/orgs/spring-cloud/projects/65) for all
  - Spring Cloud Starter Build `2021.0.0-M2` 
  - Spring Cloud Vault `3.1.0-M2` 
  - Spring Cloud Contract `3.1.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/79?closed=1))
-
 

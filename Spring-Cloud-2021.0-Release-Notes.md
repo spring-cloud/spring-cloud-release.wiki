@@ -3,6 +3,8 @@
 
 # 2021.0.1
 
+See the [project page](https://github.com/orgs/spring-cloud/projects/69) for all issues included in the release.
+
 2022-02-17
 
  - Spring Cloud Config `3.1.1` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/97?closed=1))

@@ -15,6 +15,30 @@
   * In versions prior to 3.0.0-M1, Kubernetes awareness was implemented using `spring.cloud.kubernetes.enabled` property. This property was removed and is un-supported. Instead, we use Spring Boot API: [ConditionalOnCloudPlatform](https://docs.spring.io/spring-boot/docs/current/api/org/springframework/boot/autoconfigure/condition/ConditionalOnCloudPlatform.html). If it is needed to explicitly enable or disable this awareness, use `spring.main.cloud-platform=NONE/KUBERNETES`.
 
 
+
+
+# 2022.0.0-M2
+
+2022-04-01
+
+ - Spring Cloud Stream `4.0.0-M2` 
+ - Spring Cloud Config `4.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/100?closed=1))
+ - Spring Cloud Build `4.0.0-M2` 
+ - Spring Cloud Kubernetes `3.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/42?closed=1))
+ - Spring Cloud Circuitbreaker `3.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-circuitbreaker/milestone/13?closed=1))
+ - Spring Cloud Contract `4.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/85?closed=1))
+ - Spring Cloud Consul `4.0.0-M2` 
+ - Spring Cloud Gateway `4.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/64?closed=1))
+ - Spring Cloud Starter Build `2022.0.0-M2` 
+ - Spring Cloud Function `4.0.0-M2` 
+ - Spring Cloud Vault `4.0.0-M2` 
+ - Spring Cloud Bus `4.0.0-M2` 
+ - Spring Cloud Zookeeper `4.0.0-M2` 
+ - Spring Cloud Task `3.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-task/milestone/56?closed=1))
+ - Spring Cloud Commons `4.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/99?closed=1))
+ - Spring Cloud Openfeign `4.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/51?closed=1))
+
+
 # 2022.0.0-M1
 
 All [issues](https://github.com/orgs/spring-cloud/projects/71)
@@ -33,4 +57,3 @@ All [issues](https://github.com/orgs/spring-cloud/projects/71)
  - Spring Cloud Consul `4.0.0-M1` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/60?closed=1))
  - Spring Cloud Gateway `4.0.0-M1` 
  - Spring Cloud Openfeign `4.0.0-M1` 
-

@@ -14,6 +14,7 @@ See https://projects.spring.io/spring-cloud[projects.spring.io/spring-cloud] for
 
 See the following release notes for upgrade instructions and "new and noteworthy" features (newer release trains first):
 
+- link:Spring-Cloud-2022.0-Release-Notes[2022.0 (code name: Kilburn)]
 - link:Spring-Cloud-2021.0-Release-Notes[2021.0 (code name: Jubilee)]
 - link:Spring-Cloud-2020.0-Release-Notes[2020.0 (code name: ilford)]
 - link:Spring-Cloud-Hoxton-Release-Notes[Hoxton]

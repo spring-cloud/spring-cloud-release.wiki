@@ -16,6 +16,8 @@
 
 # 2022.0.0-M2
 
+All [issues](https://github.com/orgs/spring-cloud/projects/73)
+
 2022-04-01
 
  - Spring Cloud Stream `4.0.0-M2` 

@@ -81,6 +81,8 @@ This release makes it possible for all projects except for Spring Cloud Contract
 
 # 2020.0.2
 
+Requires Spring Boot 2.4.3
+
 [All Issues](https://github.com/orgs/spring-cloud/projects/53)
 
 2021-03-17

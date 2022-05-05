@@ -1,39 +1,67 @@
 ## Spring Cloud Support Policy
-Spring Cloud follows the [Pivotal OSS support policy](https://pivotal.io/support/oss) and supports major versions for 3 years from the release date.
+Spring Cloud follows the [VMware Tanzu OSS support policy](https://tanzu.vmware.com/support/oss) for critical bugs and security issues.
 
-In addition, upon release of a major or minor version of Spring Cloud, the previous version will be supported for a 12 month period for critical bugs and security issues.
+* Major versions are supported for at least 3 years from the release date (but you must run a supported minor version).
+* Minor versions are supported for at least 12 months.
 
-As much as possible, we recommend that all users migrate to the latest GA release.
+Commercial support is also available from VMware, which offers an extended support period.
+
+All Spring Cloud releases are publicly available from Maven Central and https://repo.spring.io.
+We do not have a private repository reserved only for paying customers.
+
+We recommend that all users migrate to the latest GA release.
 
 ## Releases
-The following Spring Cloud releases are available:
-
-### Upcoming Releases
-
-2022.0 (code name Kilburn) will support Spring Boot 3.0.
-2021.0 (code name Jubilee) will support Spring Boot 2.6.
+Release Trains are a collection of individual projects. As such, release trains do not have a support timeline of their own but, rather, have a cumulative support timeline based on each included project.
 
 ### Supported Releases
-2020.0 (code name `Ilford`) is a major release that was released in December 2020 following Spring Framework 5.3 and Spring Boot 2.4. 2020.0.3 added support for Spring Boot 2.5 in addition to 2.4.
+The following table is a list of Spring Cloud Release Trains, the supported Spring Boot versions, and the included projects. Each project has a link to the official support timelines on https://spring.io. The header row is the Release Train name. For Release Trains with CALVER, the codename is included in parenthesis. The first column is the project name with a link to the support page. This table may include Release Trains that are under current development. The Release Train for these are in *italics*. For convenience, Release Trains outside of the OSS support policy are marked with strikethrough (please see the project page for up-to-date information).
 
-Hoxton was released in November 2019 and will be actively maintained until June 30, 2021 (Supporting the Spring Boot 2.2.x and 2.3.x lines. Hoxton.SR5 added support for Spring Boot 2.3.x). If critical bugs or security issues arise after that period, they will be patched until Mar 26, 2022.
+|     | *2022.0 (Kilburn)* | 2021.0 (Jubilee) | ~~2020.0 (ilford)~~ | ~~Hoxton~~ | ~~Greenwich~~ | ~~Finchley~~ | ~~Edgware~~ |
+| --- | ---------------- | ---------------- | --------------- | ------ | --------- | -------- | ------- |
+[spring-boot](https://spring.io/project/spring-boot#support) | 3.0.x | 2.7.x/2.6.x | 2.5.x/2.4.x | 2.3.x/2.2.x | 2.1.x | 2.0.x | 1.5.x |
+ |  |  |  |  |  |  |  |
+[spring-cloud-bus](https://spring.io/project/spring-cloud-bus#support) | 4.0.x | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.3.x |
+[spring-cloud-circuitbreaker](https://spring.io/project/spring-cloud-circuitbreaker#support) | 3.0.x  | 2.1.x | 2.0.x | 1.0.x | - | - | - |
+[spring-cloud-cli](https://spring.io/project/spring-cloud-cli#support) | - | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.4.x |
+[spring-cloud-cloudfoundry](https://spring.io/project/spring-cloud-cloudfoundry#support) | - | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.1.x |
+[spring-cloud-commons](https://spring.io/project/spring-cloud-commons#support) | 4.0.x  | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.3.x |
+[spring-cloud-config](https://spring.io/project/spring-cloud-config#support) | 4.0.x  | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.4.x |
+[spring-cloud-consul](https://spring.io/project/spring-cloud-consul#support) | 4.0.x  | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.3.x |
+[spring-cloud-contract](https://spring.io/project/spring-cloud-contract#support) | 4.0.x  | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.2.x |
+[spring-cloud-function](https://spring.io/project/spring-cloud-function#support) | 3.2.x  | 3.2.x | 3.1.x | 3.0.x | 2.0.x | 1.0.x | 1.0.x |
+[spring-cloud-gateway](https://spring.io/project/spring-cloud-gateway#support) | 4.0.x  | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.0.x |
+[spring-cloud-kubernetes](https://spring.io/project/spring-cloud-kubernetes#support) | 3.0.x  | 2.1.x | 2.0.x | 1.1.x | 1.0.x | - | - |
+[spring-cloud-netflix](https://spring.io/project/spring-cloud-netflix#support) | 4.0.x  | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.4.x |
+[spring-cloud-openfeign](https://spring.io/project/spring-cloud-openfeign#support) | 4.0.x  | 3.1.x | 3.0.x | 2.2.x | 2.1.x | - | - |
+[spring-cloud-security](https://spring.io/project/spring-cloud-security#support) | - | - | - | 2.2.x | 2.1.x | 2.0.x | 1.2.x |
+[spring-cloud-sleuth](https://spring.io/project/spring-cloud-sleuth#support) | - | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.3.x |
+[spring-cloud-stream](https://spring.io/project/spring-cloud-stream#support) | 4.0.x | 3.2.x | 3.1.x | Horsham.x | Fishtown.x | Elmhurst.x | Ditmars.x |
+[spring-cloud-task](https://spring.io/project/spring-cloud-task#support) | 3.0.x | 2.4.x | 2.3.x | 2.2.x | 2.1.x | 2.0.x | 1.2.x |
+[spring-cloud-vault](https://spring.io/project/spring-cloud-vault#support) | 4.0.x  | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.1.x |
+[spring-cloud-zookeeper](https://spring.io/project/spring-cloud-zookeeper#support) | 4.0.x  | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.2.x |
+
+
+### Community Projects
+
+Two community-supported projects, [Spring Cloud AWS](https://spring.io/project/spring-cloud-aws) and [Spring Cloud GCP](https://spring.io/project/spring-cloud-gcp), were included in various release trains. These projects are not included in the table above, as they are not subject to the VMware Tanzu OSS support policy. 
 
 ### End of Life Releases
 
-Greenwich was released in January 2019 (Supporting the Spring Boot 2.1.x line). Support for Greenwich ended (EOL) on December 31, 2020.
-
-Finchley was released in June 2018 and entered EOL on August 1, 2019 (supporting the Spring Boot 2.0.x line).
-
-Edgware was released in November 2017 and is the last in the line supporting Spring Boot 1.x. It [entered EOL](https://spring.io/blog/2018/07/30/spring-cloud-edgware-eol-aug-1st-2019) on August 1 2019. Dalston, Camden, Brixton, and Angel are all EOL.
+Based on their individual project support timelines, Hoxton, Greenwich, Finchley, Edgware, Dalston, Camden, Brixton, and Angel are all EOL.
 
 ### Release Train Naming
 
-In early 2020 the [release train versioning scheme changed](https://spring.io/blog/2020/04/17/spring-cloud-2020-0-0-m1-released). We now follow [Calendar Versioning](https://calver.org/) or calver for short. We will follow the `YYYY.MINOR.MICRO` [scheme](https://calver.org/#scheme) where `MINOR` is an incrementing number that starts at zero each year. The `MICRO` segment corresponds to suffixes previously used: `.0` is analogous to `.RELEASE` and `.2` is analogous to `.SR2`. Pre-release suffixes will also change from using a `.` to a `-` for the separator, for example `2020.0.0-M1` and `2020.0.0-RC2`. We will also stop prefixing snapshots with `BUILD-` -- for example `2020.0.0-SNAPSHOT`.
+In early 2020, the [release train versioning scheme changed](https://spring.io/blog/2020/04/17/spring-cloud-2020-0-0-m1-released). We now follow [Calendar Versioning](https://calver.org/) or calver for short. We follow the `YYYY.MINOR.MICRO` [scheme](https://calver.org/#scheme), where `MINOR` is an incrementing number that starts at zero each year. The `MICRO` segment corresponds to suffixes previously used: `.0` is analogous to `.RELEASE` and `.2` is analogous to `.SR2`. Pre-release suffixes also change from using a `.` to a `-` for the separator, for example `2020.0.0-M1` and `2020.0.0-RC2`. We will also stop prefixing snapshots with `BUILD-` -- for example, `2020.0.0-SNAPSHOT`. A Release Train generation is defined by the first two parts of the version, so `2020.0` (codename `Ilford`) is the Release Train generation, and `2020.0.0` is the first release. In other words, the first two parts of the version **are not MAJOR.MINOR**.
 
-The previous scheme was based on London Tube Station names. These will be continued to be used for code names, but these names will no longer be used in versions published to maven repositories.
+The previous scheme was based on London Tube Station names. These will be continued to be used for code names, but these names will no longer be used in versions published to Maven repositories.
 
 ## Third-party dependencies
-Spring Cloud provides managed dependencies for some third-party libraries. These libraries are upgraded only at the patch level for any given Spring Cloud release. Since we don’t upgrade minor or major versions of third-party libraries with our patch releases, you should check the EOL policies of projects that you depend on since you may find that you’re using a supported version of Spring Cloud against an unsupported third-party library.
+Spring Cloud provides managed dependencies for some third-party libraries. These libraries are typically upgraded at the patch level for any given Spring Cloud release. Since we typically do not upgrade the minor or major versions of third-party libraries with our patch releases, you should check the EOL policies of projects that you depend on, since you may find that you use a supported version of Spring Cloud against an unsupported third-party library.
 
 ## Commercial Support
-Commercial support for Spring Cloud is available from Pivotal. Please see https://pivotal.io/pivotal-spring-runtime for details.
+Commercial support for Spring Cloud is available from VMware.
+Please see https://tanzu.vmware.com/spring-runtime for details.
+
+
+

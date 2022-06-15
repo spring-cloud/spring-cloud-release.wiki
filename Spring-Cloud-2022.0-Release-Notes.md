@@ -14,6 +14,30 @@
 * Spring Cloud Kubernetes
   * In versions prior to 3.0.0-M1, Kubernetes awareness was implemented using `spring.cloud.kubernetes.enabled` property. This property was removed and is un-supported. Instead, we use Spring Boot API: [ConditionalOnCloudPlatform](https://docs.spring.io/spring-boot/docs/current/api/org/springframework/boot/autoconfigure/condition/ConditionalOnCloudPlatform.html). If it is needed to explicitly enable or disable this awareness, use `spring.main.cloud-platform=NONE/KUBERNETES`.
 
+
+
+# 2022.0.0-M3
+
+2022-06-15
+
+ - Spring Cloud Stream `4.0.0-M3` 
+ - Spring Cloud Config `4.0.0-M3` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/101?closed=1))
+ - Spring Cloud Build `4.0.0-M3` 
+ - Spring Cloud Starter Build `2022.0.0-M3` 
+ - Spring Cloud Kubernetes `3.0.0-M3` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/44?closed=1))
+ - Spring Cloud Circuitbreaker `3.0.0-M3` ([issues](https://github.com/spring-cloud/spring-cloud-circuitbreaker/milestone/15?closed=1))
+ - Spring Cloud Contract `4.0.0-M3` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/88?closed=1))
+ - Spring Cloud Consul `4.0.0-M3` 
+ - Spring Cloud Gateway `4.0.0-M3` 
+ - Spring Cloud Function `4.0.0-M3` 
+ - Spring Cloud Vault `4.0.0-M3` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/50?closed=1))
+ - Spring Cloud Bus `4.0.0-M3` ([issues](https://github.com/spring-cloud/spring-cloud-bus/milestone/48?closed=1))
+ - Spring Cloud Zookeeper `4.0.0-M3` 
+ - Spring Cloud Task `3.0.0-M3` ([issues](https://github.com/spring-cloud/spring-cloud-task/milestone/58?closed=1))
+ - Spring Cloud Openfeign `4.0.0-M3` 
+ - Spring Cloud Commons `4.0.0-M3` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/101?closed=1))
+
+
 # 2022.0.0-M2
 
 All [issues](https://github.com/orgs/spring-cloud/projects/73)

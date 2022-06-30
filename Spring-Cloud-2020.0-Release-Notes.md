@@ -1,3 +1,21 @@
+# 2020.0.6
+
+2022-06-30
+
+ - Spring Cloud Netflix `3.0.6`
+ - Spring Cloud Config `3.0.7`
+ - Spring Cloud Sleuth `3.0.6` 
+ - Spring Cloud Gateway `3.0.8`
+ - Spring Cloud Cloudfoundry `3.0.3` 
+ - Spring Cloud Contract `3.0.6`
+ - Spring Cloud Kubernetes `2.0.6`
+ - Spring Cloud Zookeeper `3.0.5`
+ - Spring Cloud Cli `3.0.4` 
+ - Spring Cloud Task `2.3.5` 
+ - Spring Cloud Starter Build `2020.0.6` 
+ - Spring Cloud Openfeign `3.0.7`
+ - Spring Cloud Vault `3.0.5`
+ - Spring Cloud Commons `3.0.6`
 
 
 

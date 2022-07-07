@@ -14,6 +14,10 @@ We recommend that all users migrate to the latest GA release.
 ## Releases
 Release Trains are a collection of individual projects. As such, release trains do not have a support timeline of their own but, rather, have a cumulative support timeline based on each included project.
 
+While release trains do not have a support timeline, you can assume all the projects within a given release train are still supported if the latest Spring Boot version supported by a given release train is still supported.  In general projects within a given Spring Cloud release train will no longer be supported within 3 months after Spring Boot ends its support.  Spring Boot support timelines can be found [here](https://spring.io/projects/spring-boot#support).
+
+For example, Spring Cloud 2021.0 (Jubilee) supports Spring Boot 2.7.x and 2.6.x.  You can assume that all the projects within the Spring cloud 2021.0 release train are still supported as long as Spring Boot 2.7.x is still supported.
+
 ### Supported Releases
 The following table is a list of Spring Cloud Release Trains, the supported Spring Boot versions, and the included projects. Each project has a link to the official support timelines on https://spring.io. The header row is the Release Train name. For Release Trains with CALVER, the codename is included in parenthesis. The first column is the project name with a link to the support page. This table may include Release Trains that are under current development. The Release Train for these are in *italics*. For convenience, Release Trains outside of the OSS support policy are marked with strikethrough (please see the project page for up-to-date information).
 

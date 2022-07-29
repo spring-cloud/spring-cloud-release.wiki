@@ -16,6 +16,30 @@
 
 
 
+
+
+# 2022.0.0-M4
+
+2022-07-29
+
+ - Spring Cloud Stream `4.0.0-M4` 
+ - Spring Cloud Config `4.0.0-M4` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/103?closed=1))
+ - Spring Cloud Build `4.0.0-M4` 
+ - Spring Cloud Consul `4.0.0-M4` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/62?closed=1))
+ - Spring Cloud Kubernetes `3.0.0-M4` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/47?closed=1))
+ - Spring Cloud Gateway `4.0.0-M4` 
+ - Spring Cloud Starter Build `2022.0.0-M4` 
+ - Spring Cloud Circuitbreaker `3.0.0-M4` 
+ - Spring Cloud Contract `4.0.0-M4` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/92?closed=1))
+ - Spring Cloud Bus `4.0.0-M4` 
+ - Spring Cloud Function `4.0.0-M4` 
+ - Spring Cloud Task `3.0.0-M4` ([issues](https://github.com/spring-cloud/spring-cloud-task/milestone/61?closed=1))
+ - Spring Cloud Zookeeper `4.0.0-M4` 
+ - Spring Cloud Openfeign `4.0.0-M4` 
+ - Spring Cloud Vault `4.0.0-M4` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/51?closed=1))
+ - Spring Cloud Commons `4.0.0-M4` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/102?closed=1))
+
+
 # 2022.0.0-M3
 
 2022-06-15

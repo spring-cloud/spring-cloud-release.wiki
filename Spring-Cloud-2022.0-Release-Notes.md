@@ -18,6 +18,31 @@
 
 
 
+
+
+# 2022.0.0-M5
+
+2022-10-06
+
+ - Spring Cloud Stream `4.0.0-M5` 
+ - Spring Cloud Config `4.0.0-M5` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/105?closed=1))
+ - Spring Cloud Build `4.0.0-M5` ([issues](https://github.com/spring-cloud/spring-cloud-build/milestone/41?closed=1))
+ - Spring Cloud Consul `4.0.0-M5` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/63?closed=1))
+ - Spring Cloud Gateway `4.0.0-M5` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/70?closed=1))
+ - Spring Cloud Kubernetes `3.0.0-M5` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/49?closed=1))
+ - Spring Cloud Netflix `4.0.0-M1` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/110?closed=1))
+ - Spring Cloud Starter Build `2022.0.0-M5` 
+ - Spring Cloud Circuitbreaker `3.0.0-M5` ([issues](https://github.com/spring-cloud/spring-cloud-circuitbreaker/milestone/17?closed=1))
+ - Spring Cloud Contract `4.0.0-M5` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/93?closed=1))
+ - Spring Cloud Bus `4.0.0-M5` ([issues](https://github.com/spring-cloud/spring-cloud-bus/milestone/49?closed=1))
+ - Spring Cloud Function `4.0.0-M5` 
+ - Spring Cloud Task `3.0.0-M5` ([issues](https://github.com/spring-cloud/spring-cloud-task/milestone/62?closed=1))
+ - Spring Cloud Zookeeper `4.0.0-M5` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/milestone/40?closed=1))
+ - Spring Cloud Openfeign `4.0.0-M5` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/53?closed=1))
+ - Spring Cloud Vault `4.0.0-M5` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/52?closed=1))
+ - Spring Cloud Commons `4.0.0-M5` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/104?closed=1))
+
+
 # 2022.0.0-M4
 
 2022-07-29

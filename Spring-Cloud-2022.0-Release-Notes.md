@@ -6,13 +6,20 @@
 * Spring Cloud Cloudfoundry
   * This project has been removed from the release train.
 * Spring Cloud Commons
-  * AsyncRestTemplate has been removed in Spring Framework 6, therefor auto-configuration for load balancer has been removed.
+  * AsyncRestTemplate has been removed in Spring Framework 6, therefore auto-configuration for LoadBalancer has been removed.
   * Migrated to new Spring Security OAuth 2 for Token Relay.
   * `spring.config.use-legacy-processing=true` no longer enables bootstrap because of changes in Spring Boot 3.0. Please use `spring.cloud.bootstrap.enabled=true`.
+  * LoadBalancer `ResponseData` now uses `org.springframework.http.HttpStatusCode`.
 * Spring Cloud Sleuth
   * This project has been removed from the release train. The core of this project has moved to [Micrometer Tracing](https://micrometer.io/docs/tracing) project and the instrumentations will be moved to [Micrometer](https://micrometer.io) and all respective projects (no longer all instrumentations will be done in a single repository.
 * Spring Cloud Kubernetes
   * In versions prior to 3.0.0-M1, Kubernetes awareness was implemented using `spring.cloud.kubernetes.enabled` property. This property was removed and is un-supported. Instead, we use Spring Boot API: [ConditionalOnCloudPlatform](https://docs.spring.io/spring-boot/docs/current/api/org/springframework/boot/autoconfigure/condition/ConditionalOnCloudPlatform.html). If it is needed to explicitly enable or disable this awareness, use `spring.main.cloud-platform=NONE/KUBERNETES`.
+* Spring Cloud OpenFeign
+  * LoadBalancer `ResponseData` now uses `org.springframework.http.HttpStatusCode`.
+  * OAuth2 support has been migrated to Spring Security OAuth2 client.
+  * `feign.autoconfiguration.jackson.enabled` is now set to `true` by default.
+  * In keeping with the changes in the upstream Feign project, `decode404` property and `decode404` segments in method signatures have been changed to `dismiss404`.
+  * Deprecated constructors and methods have been removed.
 
 
 

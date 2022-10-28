@@ -27,6 +27,31 @@
 
 
 
+
+
+# 2022.0.0-RC1
+
+2022-10-28
+
+ - Spring Cloud Bus `4.0.0-RC1` 
+ - Spring Cloud Contract `4.0.0-RC1` 
+ - Spring Cloud Function `4.0.0-RC1` 
+ - Spring Cloud Vault `4.0.0-RC1` 
+ - Spring Cloud Circuitbreaker `3.0.0-RC1` 
+ - Spring Cloud Openfeign `4.0.0-RC1` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/56?closed=1))
+ - Spring Cloud Zookeeper `4.0.0-RC1` 
+ - Spring Cloud Commons `4.0.0-RC1` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/106?closed=1))
+ - Spring Cloud Kubernetes `3.0.0-RC1` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/51?closed=1))
+ - Spring Cloud Task `3.0.0-RC1` ([issues](https://github.com/spring-cloud/spring-cloud-task/milestone/66?closed=1))
+ - Spring Cloud Netflix `4.0.0-RC1` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/115?closed=1))
+ - Spring Cloud Stream `4.0.0-RC1` 
+ - Spring Cloud Consul `4.0.0-RC1` 
+ - Spring Cloud Starter Build `2022.0.0-RC1` 
+ - Spring Cloud Gateway `4.0.0-RC1` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/71?closed=1))
+ - Spring Cloud Config `4.0.0-RC1` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/108?closed=1))
+ - Spring Cloud Build `4.0.0-RC1` 
+
+
 # 2022.0.0-M5
 
 2022-10-06

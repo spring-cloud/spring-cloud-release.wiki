@@ -10,6 +10,7 @@
   * Migrated to new Spring Security OAuth 2 for Token Relay.
   * `spring.config.use-legacy-processing=true` no longer enables bootstrap because of changes in Spring Boot 3.0. Please use `spring.cloud.bootstrap.enabled=true`.
   * LoadBalancer `ResponseData` now uses `org.springframework.http.HttpStatusCode`.
+  * Deprecated constructors have been removed from `ReactorLoadBalancerExchangeFilterFunction`, `RetryableLoadBalancerExchangeFilterFunction`, `RetryLoadBalancerInterceptor`, `BlockingLoadBalancerClient`, `HealthCheckServiceInstanceListSupplier`, `HintBasedServiceInstanceListSupplier`, `LoadBalancerServiceInstanceCookieTransformer`, `RequestBasedStickySessionServiceInstanceListSupplier`, `LoadBalancerClientFactory`. There are newer constructors in place that the users will need to migrate to.
 * Spring Cloud Sleuth
   * This project has been removed from the release train. The core of this project has moved to [Micrometer Tracing](https://micrometer.io/docs/tracing) project and the instrumentations will be moved to [Micrometer](https://micrometer.io) and all respective projects (no longer all instrumentations will be done in a single repository.
 * Spring Cloud Kubernetes
@@ -22,7 +23,7 @@
   * Deprecated constructors and methods have been removed.
 * Spring Cloud Netflix
   * Removed unnecessary `@EnableEurekaClient` annotation
-  * Removed deprecated `org.springframework.cloud.netflix.eureka.http.RestTemplateDiscoveryClientOptionalArgs#RestTemplateDiscoveryClientOptionalArgs()` constructor
+  * Removed deprecated `RestTemplateDiscoveryClientOptionalArgs#RestTemplateDiscoveryClientOptionalArgs()` constructor
 
 
 

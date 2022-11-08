@@ -11,6 +11,7 @@
   * `spring.config.use-legacy-processing=true` no longer enables bootstrap because of changes in Spring Boot 3.0. Please use `spring.cloud.bootstrap.enabled=true`.
   * LoadBalancer `ResponseData` now uses `org.springframework.http.HttpStatusCode`.
   * Deprecated constructors have been removed from `ReactorLoadBalancerExchangeFilterFunction`, `RetryableLoadBalancerExchangeFilterFunction`, `RetryLoadBalancerInterceptor`, `BlockingLoadBalancerClient`, `HealthCheckServiceInstanceListSupplier`, `HintBasedServiceInstanceListSupplier`, `LoadBalancerServiceInstanceCookieTransformer`, `RequestBasedStickySessionServiceInstanceListSupplier`, `LoadBalancerClientFactory`. There are newer constructors in place that the users will need to migrate to.
+  * The way the scheme is being resolved for service instances has been changed [#1168](https://github.com/spring-cloud/spring-cloud-commons/pull/1168). The users can now override the `getScheme()` method to provide their own implementation and might need to do so to maintain compatibility.
 * Spring Cloud Sleuth
   * This project has been removed from the release train. The core of this project has moved to [Micrometer Tracing](https://micrometer.io/docs/tracing) project and the instrumentations will be moved to [Micrometer](https://micrometer.io) and all respective projects (no longer all instrumentations will be done in a single repository.
 * Spring Cloud Kubernetes

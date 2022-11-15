@@ -14,6 +14,7 @@
   * The way the scheme is being resolved for service instances has been changed [#1168](https://github.com/spring-cloud/spring-cloud-commons/pull/1168). The users can now override the `getScheme()` method to provide their own implementation and might need to do so to maintain compatibility.
   * Removed `@EnableCircuitBreaker` as it was only used by Hystrix in Spring Cloud Netflix which is no longer supported
   * Remove `@SpringCloudApplication` annotation.  `@EnableDiscoveryClient` and `@EnableCircuitBreaker` are no longer needed.
+  * Removed classes and interfaces under `org.springframework.commons.httpclient` [#1171](https://github.com/spring-cloud/spring-cloud-commons/issues/1171)
 * Spring Cloud Sleuth
   * This project has been removed from the release train. The core of this project has moved to [Micrometer Tracing](https://micrometer.io/docs/tracing) project and the instrumentations will be moved to [Micrometer](https://micrometer.io) and all respective projects (no longer all instrumentations will be done in a single repository.
 * Spring Cloud Kubernetes

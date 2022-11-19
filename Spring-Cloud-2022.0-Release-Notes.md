@@ -42,6 +42,8 @@
 
 # 2022.0.0-RC2
 
+[All issues](https://github.com/orgs/spring-cloud/projects/87)
+
 2022-11-17
 
  - Spring Cloud Task `3.0.0-RC2` ([issues](https://github.com/spring-cloud/spring-cloud-task/milestone/67?closed=1))

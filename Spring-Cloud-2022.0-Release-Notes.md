@@ -27,6 +27,7 @@
   * In keeping with the changes in the upstream Feign project, `decode404` property and `decode404` segments in method signatures have been changed to `dismiss404`.
   * Deprecated constructors and methods have been removed.
   * In keeping with the changes in Spring Framework, support for Apache HttpClient 4 has been removed. Apache HttpClient 5 is the recommended replacement and its support has been available for some time now.
+  * `spring.cloud.openfeign.metrics` property prefix has been changed to `spring.cloud.openfeign.micrometer`.
 * Spring Cloud Netflix
   * Removed unnecessary `@EnableEurekaClient` annotation
   * Removed deprecated `RestTemplateDiscoveryClientOptionalArgs#RestTemplateDiscoveryClientOptionalArgs()` constructor

@@ -31,6 +31,7 @@
 * Spring Cloud Netflix
   * Removed unnecessary `@EnableEurekaClient` annotation
   * Removed deprecated `RestTemplateDiscoveryClientOptionalArgs#RestTemplateDiscoveryClientOptionalArgs()` constructor
+  * Switched to default eager `@FeignClient` attribute resolution. If you would like to go back to lazy attributes resolution (for example, for tests with Spring Cloud Contract integration), set `spring.cloud.openfeign.lazy-attributes-resolution` to `true`.
 
 
 

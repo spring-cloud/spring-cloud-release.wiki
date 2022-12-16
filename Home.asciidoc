@@ -21,3 +21,6 @@ See the following release notes for upgrade instructions and "new and noteworthy
 
 https://github.com/spring-projects/spring-cloud/wiki#release-notes[Previous release notes]
 
+== AOT and native image support
+
+You can find current information on AOT and native image support in Spring Cloud projects link:AOT-transformations-and-native-image-support[here].

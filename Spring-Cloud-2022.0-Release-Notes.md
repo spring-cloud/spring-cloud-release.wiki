@@ -33,6 +33,30 @@
   * Removed deprecated `RestTemplateDiscoveryClientOptionalArgs#RestTemplateDiscoveryClientOptionalArgs()` constructor
   * Switched to default eager `@FeignClient` attribute resolution. If you would like to go back to lazy attributes resolution (for example, for tests with Spring Cloud Contract integration), set `spring.cloud.openfeign.lazy-attributes-resolution` to `true`.
 
+# 2022.0.0
+
+2022-12-16
+
+ - Spring Cloud Vault `4.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/53?closed=1))
+ - Spring Cloud Kubernetes `3.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/55?closed=1))
+ - Spring Cloud Function `4.0.0` 
+ - Spring Cloud Zookeeper `4.0.0` 
+ - Spring Cloud Circuitbreaker `3.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-circuitbreaker/milestone/19?closed=1))
+ - Spring Cloud Task `3.0.0` 
+ - Spring Cloud Bus `4.0.0` 
+ - Spring Cloud Stream `4.0.0` 
+ - Spring Cloud Openfeign `4.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/59?closed=1))
+ - Spring Cloud Commons `4.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/109?closed=1))
+ - Spring Cloud Contract `4.0.0` 
+ - Spring Cloud Starter Build `2022.0.0` 
+ - Spring Cloud Netflix `4.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/117?closed=1))
+ - Spring Cloud Consul `4.0.0` 
+ - Spring Cloud Config `4.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/112?closed=1))
+ - Spring Cloud Build `4.0.0` 
+ - Spring Cloud Gateway `4.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/74?closed=1))
+
+
+
 # 2022.0.0-RC3
 
 2022-12-01

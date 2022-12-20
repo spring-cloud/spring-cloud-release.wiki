@@ -21,7 +21,7 @@ For example, Spring Cloud 2021.0 (Jubilee) supports Spring Boot 2.7.x and 2.6.x.
 ### Supported Releases
 The following table is a list of Spring Cloud Release Trains, the supported Spring Boot versions, and the included projects. Each project has a link to the official support timelines on https://spring.io. The header row is the Release Train name. For Release Trains with CALVER, the codename is included in parenthesis. The first column is the project name with a link to the support page. This table may include Release Trains that are under current development. The Release Train for these are in *italics*. For convenience, Release Trains outside of the OSS support policy are marked with strikethrough (please see the project page for up-to-date information).
 
-|     | *2022.0 (Kilburn)* | 2021.0 (Jubilee) | ~~2020.0 (ilford)~~ | ~~Hoxton~~ | ~~Greenwich~~ | ~~Finchley~~ | ~~Edgware~~ |
+|     | 2022.0 (Kilburn) | 2021.0 (Jubilee) | ~~2020.0 (ilford)~~ | ~~Hoxton~~ | ~~Greenwich~~ | ~~Finchley~~ | ~~Edgware~~ |
 | --- | ---------------- | ---------------- | --------------- | ------ | --------- | -------- | ------- |
 [spring-boot](https://spring.io/projects/spring-boot#support) | 3.0.x | 2.7.x/2.6.x | 2.5.x/2.4.x | 2.3.x/2.2.x | 2.1.x | 2.0.x | 1.5.x |
  |  |  |  |  |  |  |  |

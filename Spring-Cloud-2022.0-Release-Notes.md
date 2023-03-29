@@ -42,6 +42,8 @@
 
 2023-03-28
 
+[All issues/PRs](https://github.com/orgs/spring-cloud/projects/104/views/1?layout=board)
+
  - Spring Cloud Vault `4.0.1` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/55?closed=1))
  - Spring Cloud Circuitbreaker `3.0.1` 
  - Spring Cloud Kubernetes `3.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/57?closed=1))

@@ -3,6 +3,28 @@
 
 
 
+
+
+# 2021.0.7
+
+2023-04-27
+
+ - Spring Cloud Netflix `3.1.6` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/118?closed=1))
+ - Spring Cloud Sleuth `3.1.8` ([issues](https://github.com/spring-cloud/spring-cloud-sleuth/milestone/106?closed=1))
+ - Spring Cloud Starter Build `2021.0.7` 
+ - Spring Cloud Config `3.1.7` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/114?closed=1))
+ - Spring Cloud Build `3.1.7` 
+ - Spring Cloud Gateway `3.1.7` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/80?closed=1))
+ - Spring Cloud Consul `3.1.3` ([issues](https://github.com/spring-cloud/spring-cloud-consul/milestone/66?closed=1))
+ - Spring Cloud Contract `3.1.7` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/99?closed=1))
+ - Spring Cloud Vault `3.1.3` ([issues](https://github.com/spring-cloud/spring-cloud-vault/milestone/58?closed=1))
+ - Spring Cloud Function `3.2.10` 
+ - Spring Cloud Openfeign `3.1.7` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/62?closed=1))
+ - Spring Cloud Circuitbreaker `2.1.7` 
+ - Spring Cloud Stream `3.2.8` 
+ - Spring Cloud Kubernetes `2.1.7` 
+
+
 # 2021.0.5
 
 2022-11-03

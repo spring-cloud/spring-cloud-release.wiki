@@ -44,6 +44,8 @@
 
 2023-05-25
 
+See all issues and pull requests for this release [here](https://github.com/orgs/spring-cloud/projects/107).
+
  - Spring Cloud Kubernetes `3.0.3` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/milestone/58?closed=1))
  - Spring Cloud Task `3.0.3` 
  - Spring Cloud Function `4.0.3` 

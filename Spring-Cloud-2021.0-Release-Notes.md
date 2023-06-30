@@ -1,9 +1,19 @@
+# 2021.0.8
 
+2023-06-29
 
-
-
-
-
+- Spring Cloud Kubernetes    `2.1.8` ([tag](https://github.com/spring-cloud/spring-cloud-kubernetes/releases/tag/v2.1.8))
+- Spring Cloud Task    `2.4.6` ([tag](https://github.com/spring-cloud/spring-cloud-task/releases/tag/v2.4.6))
+- Spring Cloud Function    `3.2.11` ([issues](https://github.com/spring-cloud/spring-cloud-function/releases/tag/v3.2.11)
+- Spring Cloud Commons    `3.1.7` ([issues](https://github.com/spring-cloud/spring-cloud-commons/milestone/114?closed=1))
+- Spring Cloud Circuitbreaker    `3.0.2` ([tag](https://github.com/spring-cloud/spring-cloud-circuitbreaker/releases/tag/v3.0.2))
+- Spring Cloud Openfeign    `3.1.8` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/63?closed=1))
+- Spring Cloud Gateway    `3.1.8` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/84?closed=1))
+- Spring Cloud Stream    `3.2.9` ([tag](https://github.com/spring-cloud/spring-cloud-circuitbreaker/releases/tag/v3.2.9)
+- Spring Cloud Contract    `3.1.8` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/102?closed=1))
+- Spring Cloud Config    `3.1.8` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/116?closed=1))
+- Spring Cloud Build    `3.1.8` 
+- Spring Cloud Netflix    `3.1.7` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/milestone/123?closed=1))
 
 # 2021.0.7
 

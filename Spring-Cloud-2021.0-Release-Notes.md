@@ -9,7 +9,7 @@
 - Spring Cloud Circuitbreaker    `3.0.2` ([tag](https://github.com/spring-cloud/spring-cloud-circuitbreaker/releases/tag/v3.0.2))
 - Spring Cloud Openfeign    `3.1.8` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/milestone/63?closed=1))
 - Spring Cloud Gateway    `3.1.8` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/milestone/84?closed=1))
-- Spring Cloud Stream    `3.2.9` ([tag](https://github.com/spring-cloud/spring-cloud-circuitbreaker/releases/tag/v3.2.9))
+- Spring Cloud Stream    `3.2.9` ([tag](https://github.com/spring-cloud/spring-cloud-stream/releases/tag/v3.2.9))
 - Spring Cloud Contract    `3.1.8` ([issues](https://github.com/spring-cloud/spring-cloud-contract/milestone/102?closed=1))
 - Spring Cloud Config    `3.1.8` ([issues](https://github.com/spring-cloud/spring-cloud-config/milestone/116?closed=1))
 - Spring Cloud Build    `3.1.8` 

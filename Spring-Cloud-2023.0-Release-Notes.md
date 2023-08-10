@@ -5,6 +5,8 @@
 
 2023-08-10
 
+[All issues](https://github.com/orgs/spring-cloud/projects/103/views/1)
+
  - Spring Cloud Consul `4.1.0-M1` ([issues](https://github.com/spring-cloud/spring-cloud-consul/releases/tag/v4.1.0-M1))
  - Spring Cloud Gateway `4.1.0-M1` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/releases/tag/v4.1.0-M1))
  - Spring Cloud Zookeeper `4.1.0-M1` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/releases/tag/v4.1.0-M1))

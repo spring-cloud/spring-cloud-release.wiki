@@ -42,6 +42,31 @@
 
 
 
+
+
+# 2022.0.6-SNAPSHOT
+
+2024-02-23
+
+ - Spring Cloud Netflix `4.0.5-SNAPSHOT` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/releases/tag/v4.0.5-SNAPSHOT))
+ - Spring Cloud Function `4.0.7-SNAPSHOT` ([issues](https://github.com/spring-cloud/spring-cloud-function/releases/tag/v4.0.7-SNAPSHOT))
+ - Spring Cloud Gateway `4.0.10-SNAPSHOT` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/releases/tag/v4.0.10-SNAPSHOT))
+ - Spring Cloud Kubernetes `3.0.6-SNAPSHOT` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/releases/tag/v3.0.6-SNAPSHOT))
+ - Spring Cloud Commons `4.0.6-SNAPSHOT` ([issues](https://github.com/spring-cloud/spring-cloud-commons/releases/tag/v4.0.6-SNAPSHOT))
+ - Spring Cloud Contract `4.0.6-SNAPSHOT` ([issues](https://github.com/spring-cloud/spring-cloud-contract/releases/tag/v4.0.6-SNAPSHOT))
+ - Spring Cloud Config `4.0.6-SNAPSHOT` ([issues](https://github.com/spring-cloud/spring-cloud-config/releases/tag/v4.0.6-SNAPSHOT))
+ - Spring Cloud Bus `4.0.4-SNAPSHOT` ([issues](https://github.com/spring-cloud/spring-cloud-bus/releases/tag/v4.0.4-SNAPSHOT))
+ - Spring Cloud Stream `4.0.6-SNAPSHOT` ([issues](https://github.com/spring-cloud/spring-cloud-stream/releases/tag/v4.0.6-SNAPSHOT))
+ - Spring Cloud Openfeign `4.0.7-SNAPSHOT` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/releases/tag/v4.0.7-SNAPSHOT))
+ - Spring Cloud Zookeeper `4.0.3-SNAPSHOT` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/releases/tag/v4.0.3-SNAPSHOT))
+ - Spring Cloud Build `4.0.7-SNAPSHOT` ([issues](https://github.com/spring-cloud/spring-cloud-build/releases/tag/v4.0.7-SNAPSHOT))
+ - Spring Cloud Task `3.0.5-SNAPSHOT` ([issues](https://github.com/spring-cloud/spring-cloud-task/releases/tag/v3.0.5-SNAPSHOT))
+ - Spring Cloud Consul `4.0.5-SNAPSHOT` ([issues](https://github.com/spring-cloud/spring-cloud-consul/releases/tag/v4.0.5-SNAPSHOT))
+ - Spring Cloud Vault `4.0.3-SNAPSHOT` ([issues](https://github.com/spring-cloud/spring-cloud-vault/releases/tag/v4.0.3-SNAPSHOT))
+ - Spring Cloud Circuitbreaker `3.0.5-SNAPSHOT` ([issues](https://github.com/spring-cloud/spring-cloud-circuitbreaker/releases/tag/v3.0.5-SNAPSHOT))
+ - Spring Cloud Starter Build `2022.0.6-SNAPSHOT` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2022.0.6-SNAPSHOT))
+
+
 # 2022.0.5
 
 2024-01-26

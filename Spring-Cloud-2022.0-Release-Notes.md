@@ -44,6 +44,18 @@
 
 
 
+
+
+# 2022.0.7
+
+2024-05-29
+
+ - Spring Cloud Starter Build `2022.0.7` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2022.0.7))
+ - Spring Cloud Build `4.0.8` ([issues](https://github.com/spring-cloud/spring-cloud-build/releases/tag/v4.0.8))
+ - Spring Cloud Config `4.0.7` ([issues](https://github.com/spring-cloud/spring-cloud-config/releases/tag/v4.0.7))
+ - Spring Cloud Vault `4.0.4` ([issues](https://github.com/spring-cloud/spring-cloud-vault/releases/tag/v4.0.4))
+
+
 # 2022.0.6-SNAPSHOT
 
 2024-02-23

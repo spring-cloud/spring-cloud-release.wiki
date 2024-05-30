@@ -1,6 +1,27 @@
 
 
 
+
+
+# 2023.0.2
+
+2024-05-30
+
+ - Spring Cloud Vault `4.1.2` ([issues](https://github.com/spring-cloud/spring-cloud-vault/releases/tag/v4.1.2))
+ - Spring Cloud Kubernetes `3.1.2` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/releases/tag/v3.1.2))
+ - Spring Cloud Function `4.1.2` ([issues](https://github.com/spring-cloud/spring-cloud-function/releases/tag/v4.1.2))
+ - Spring Cloud Task `3.1.1` ([issues](https://github.com/spring-cloud/spring-cloud-task/releases/tag/v3.1.1))
+ - Spring Cloud Commons `4.1.3` ([issues](https://github.com/spring-cloud/spring-cloud-commons/releases/tag/v4.1.3))
+ - Spring Cloud Starter Build `2023.0.2` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2023.0.2))
+ - Spring Cloud Openfeign `4.1.2` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/releases/tag/v4.1.2))
+ - Spring Cloud Stream `4.1.2` ([issues](https://github.com/spring-cloud/spring-cloud-stream/releases/tag/v4.1.2))
+ - Spring Cloud Gateway `4.1.4` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/releases/tag/v4.1.4))
+ - Spring Cloud Config `4.1.2` ([issues](https://github.com/spring-cloud/spring-cloud-config/releases/tag/v4.1.2))
+ - Spring Cloud Build `4.1.2` ([issues](https://github.com/spring-cloud/spring-cloud-build/releases/tag/v4.1.2))
+ - Spring Cloud Contract `4.1.3` ([issues](https://github.com/spring-cloud/spring-cloud-contract/releases/tag/v4.1.3))
+ - Spring Cloud Netflix `4.1.2` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/releases/tag/v4.1.2))
+
+
 # 2023.0.1
 
 2024-03-27

@@ -5,6 +5,8 @@
 
 # 2023.0.2
 
+This release adds compatibility to the Spring Boot 3.3.x line as well as the existing support for the Spring Boot 3.2.x line.
+
 2024-05-30
 
  - Spring Cloud Vault `4.1.2` ([issues](https://github.com/spring-cloud/spring-cloud-vault/releases/tag/v4.1.2))

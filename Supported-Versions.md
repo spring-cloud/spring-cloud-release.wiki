@@ -16,7 +16,7 @@ Release Trains are a collection of individual projects. As such, release trains 
 
 While release trains do not have a support timeline, you can assume all the projects within a given release train are still supported if the latest Spring Boot version supported by a given release train is still supported.  In general projects within a given Spring Cloud release train will no longer be supported within 3 months after Spring Boot ends its support.  Spring Boot support timelines can be found [here](https://spring.io/projects/spring-boot#support).
 
-For example, Spring Cloud 2021.0 (Jubilee) supports Spring Boot 2.7.x and 2.6.x.  You can assume that all the projects within the Spring cloud 2021.0 release train are still supported as long as Spring Boot 2.7.x is still supported.
+For example, Spring Cloud 2023.0 (Leyton) supports Spring Boot 3.3.x and 3.2.x.  You can assume that all the projects within the Spring cloud 2023.0 release train are still supported as long as Spring Boot 3.3.x is still supported.
 
 ### Supported Releases
 The following table is a list of Spring Cloud Release Trains, the supported Spring Boot versions, and the included projects. Each project has a link to the official support timelines on https://spring.io. The header row is the Release Train name. For Release Trains with CALVER, the codename is included in parenthesis. The first column is the project name with a link to the support page. This table may include Release Trains that are under current development. The Release Train for these are in *italics*. For convenience, Release Trains outside of the OSS support policy are marked with strikethrough (please see the project page for up-to-date information).
@@ -52,7 +52,7 @@ Two community-supported projects, [Spring Cloud AWS](https://spring.io/project/s
 
 ### End of Life Releases
 
-Based on their individual project support timelines, Hoxton, Greenwich, Finchley, Edgware, Dalston, Camden, Brixton, and Angel are all EOL.
+Based on their individual project support timelines, ilford, Hoxton, Greenwich, Finchley, Edgware, Dalston, Camden, Brixton, and Angel are all EOL.
 
 ### Release Train Naming
 
@@ -63,9 +63,9 @@ The previous scheme was based on London Tube Station names. These will be contin
 ## Third-party dependencies
 Spring Cloud provides managed dependencies for some third-party libraries. These libraries are typically upgraded at the patch level for any given Spring Cloud release. Since we typically do not upgrade the minor or major versions of third-party libraries with our patch releases, you should check the EOL policies of projects that you depend on, since you may find that you use a supported version of Spring Cloud against an unsupported third-party library.
 
-## Commercial Support
-Commercial support for Spring Cloud is available from VMware.
-Please see https://tanzu.vmware.com/spring-runtime for details.
+## Enterprise Support
+Enterprise support for Spring Cloud is available.
+Please see https://spring.io/support for details.
 
 
 

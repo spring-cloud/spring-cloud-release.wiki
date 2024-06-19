@@ -28,3 +28,8 @@ The following table is a list of EOL Spring Cloud Release Trains, the supported 
 [spring-cloud-task](https://spring.io/projects/spring-cloud-task#support) | 3.0.x | 2.4.x | 2.3.x | 2.2.x | 2.1.x | 2.0.x | 1.2.x |
 [spring-cloud-vault](https://spring.io/projects/spring-cloud-vault#support) | 4.0.x  | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.1.x |
 [spring-cloud-zookeeper](https://spring.io/projects/spring-cloud-zookeeper#support) | 4.0.x  | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.2.x |
+
+
+## Community Projects
+
+Two community-supported projects, [Spring Cloud AWS](https://spring.io/project/spring-cloud-aws) and [Spring Cloud GCP](https://spring.io/project/spring-cloud-gcp), were included in various release trains. These projects are not included in the table above, as they are not subject to the Spring OSS support policy. 

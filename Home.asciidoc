@@ -12,7 +12,7 @@ See https://projects.spring.io/spring-cloud[projects.spring.io/spring-cloud] for
 
 == Supported Versions
 
-Please see link:Supported-Versions[Supported Versions] for the current list of maintained Release Train versions. The link:Historical-Versions[Historical Versions] page, lists all End-of-Life Release Trains.
+Please see link:Supported-Versions#supported-releases[Supported Versions] for the current list of maintained Release Train versions. The link:Historical-Versions[Historical Versions] page, lists all End-of-Life Release Trains.
 
 == Release Notes
 

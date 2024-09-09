@@ -46,6 +46,31 @@
 
 
 
+
+
+# 2022.0.8
+
+2024-09-09
+
+ - Spring Cloud Bus `4.0.4` ([issues](https://github.com/spring-cloud/spring-cloud-bus/releases/tag/v4.0.4))
+ - Spring Cloud Contract `4.0.8` ([issues](https://github.com/spring-cloud/spring-cloud-contract/releases/tag/v4.0.8))
+ - Spring Cloud Gateway `4.0.11` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/releases/tag/v4.0.11))
+ - Spring Cloud Zookeeper `4.0.3` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/releases/tag/v4.0.3))
+ - Spring Cloud Build `4.0.9` ([issues](https://github.com/spring-cloud/spring-cloud-build/releases/tag/v4.0.9))
+ - Spring Cloud Config `4.0.8` ([issues](https://github.com/spring-cloud/spring-cloud-config/releases/tag/v4.0.8))
+ - Spring Cloud Task `3.0.5` ([issues](https://github.com/spring-cloud/spring-cloud-task/releases/tag/v3.0.5))
+ - Spring Cloud Function `4.0.9` ([issues](https://github.com/spring-cloud/spring-cloud-function/releases/tag/v4.0.9))
+ - Spring Cloud Kubernetes `3.0.6` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/releases/tag/v3.0.6))
+ - Spring Cloud Openfeign `4.0.7` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/releases/tag/v4.0.7))
+ - Spring Cloud Stream `4.0.6` ([issues](https://github.com/spring-cloud/spring-cloud-stream/releases/tag/v4.0.6))
+ - Spring Cloud Vault `4.0.5` ([issues](https://github.com/spring-cloud/spring-cloud-vault/releases/tag/v4.0.5))
+ - Spring Cloud Commons `4.0.6` ([issues](https://github.com/spring-cloud/spring-cloud-commons/releases/tag/v4.0.6))
+ - Spring Cloud Circuitbreaker `3.0.5` ([issues](https://github.com/spring-cloud/spring-cloud-circuitbreaker/releases/tag/v3.0.5))
+ - Spring Cloud Starter Build `2022.0.8` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2022.0.8))
+ - Spring Cloud Netflix `4.0.6` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/releases/tag/v4.0.6))
+ - Spring Cloud Consul `4.0.5` ([issues](https://github.com/spring-cloud/spring-cloud-consul/releases/tag/v4.0.5))
+
+
 # 2022.0.7
 
 2024-05-29

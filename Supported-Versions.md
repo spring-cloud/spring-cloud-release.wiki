@@ -4,7 +4,7 @@ Spring Cloud follows the [VMware Tanzu OSS support policy](https://tanzu.vmware.
 * Major versions are supported for at least 3 years from the release date (but you must run a supported minor version).
 * Minor versions are supported for at least 12 months.
 
-Commercial support is also available from VMware, which offers an extended support period.
+Commercial support is also available from Broadcom, which offers an extended support period.
 
 All Spring Cloud releases are publicly available from Maven Central and https://repo.spring.io.
 We do not have a private repository reserved only for paying customers.

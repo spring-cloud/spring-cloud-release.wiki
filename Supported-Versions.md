@@ -43,7 +43,7 @@ The following table is a list of Spring Cloud Release Trains, the supported Spri
 
 ### Historical Versions
 
-See [Historical Versions](../Historical-Versions) for the full list of End of Life Release trains.
+See [Historical Versions](https://github.com/spring-cloud/spring-cloud-release/wiki/Historical-Versions) for the full list of End of Life Release trains.
 
 ### Release Train Naming
 

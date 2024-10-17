@@ -4,7 +4,7 @@ Spring Cloud follows the [VMware Tanzu OSS support policy](https://tanzu.vmware.
 * Major versions are supported for at least 3 years from the release date (but you must run a supported minor version).
 * Minor versions are supported for at least 12 months.
 
-Commercial support is also available from Broadcom, which offers an extended support period.
+Commercial support is also available from VMware, which offers an extended support period.
 
 All Spring Cloud releases are publicly available from Maven Central and https://repo.spring.io.
 We do not have a private repository reserved only for paying customers.
@@ -36,6 +36,7 @@ The following table is a list of Spring Cloud Release Trains, the supported Spri
 [spring-cloud-kubernetes](https://spring.io/projects/spring-cloud-kubernetes#support) | _3.2.x_ | 3.1.x | 3.0.x  |
 [spring-cloud-netflix](https://spring.io/projects/spring-cloud-netflix#support) | _4.2.x_ | 4.1.x | 4.0.x  |
 [spring-cloud-openfeign](https://spring.io/projects/spring-cloud-openfeign#support) | _4.2.x_ | 4.1.x | 4.0.x  |
+[spring-cloud-stream](https://spring.io/projects/spring-cloud-stream#support) | _4.1.x_ | 4.0.x | 3.2.x |
 [spring-cloud-task](https://spring.io/projects/spring-cloud-task#support) | _3.2.x_ | 3.1.x | 3.0.x |
 [spring-cloud-vault](https://spring.io/projects/spring-cloud-vault#support) | _4.2.x_ | 4.1.x | 4.0.x  |
 [spring-cloud-zookeeper](https://spring.io/projects/spring-cloud-zookeeper#support) | _4.2.x_ | 4.1.x | 4.0.x  |

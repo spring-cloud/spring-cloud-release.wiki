@@ -48,6 +48,19 @@
 
 
 
+
+
+# 2022.0.9
+
+2024-11-21
+
+ - Spring Cloud Contract `4.0.9` ([issues](https://github.com/spring-cloud/spring-cloud-contract/releases/tag/v4.0.9))
+ - Spring Cloud Netflix `4.0.7` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/releases/tag/v4.0.7))
+ - Spring Cloud Starter Build `2022.0.9` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2022.0.9))
+ - Spring Cloud Build `4.0.10` ([issues](https://github.com/spring-cloud/spring-cloud-build/releases/tag/v4.0.10))
+ - Spring Cloud Openfeign `4.0.8` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/releases/tag/v4.0.8))
+
+
 # 2022.0.8
 
 2024-09-09

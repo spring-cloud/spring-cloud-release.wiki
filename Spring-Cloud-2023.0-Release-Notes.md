@@ -1,15 +1,10 @@
 
 
-
-
-
-
-
-
-
 # 2023.0.4
 
 2024-11-26
+
+**WARNING**: Spring Cloud Gateway 4.1.6 was updated to use `HttpHeaders#headerSet` where appropriate. This change requires [Spring Framework 6.1.15+](https://github.com/spring-projects/spring-framework/issues/33823), which is available in Spring Boot 3.2.12+ or 3.3.6+. See [issue 3596](https://github.com/spring-cloud/spring-cloud-gateway/issues/3596) for more details.
 
  - Spring Cloud Bus `4.1.3` ([issues](https://github.com/spring-cloud/spring-cloud-bus/releases/tag/v4.1.3))
  - Spring Cloud Starter Build `2023.0.4` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2023.0.4))

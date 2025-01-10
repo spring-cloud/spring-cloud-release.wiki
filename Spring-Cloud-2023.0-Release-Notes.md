@@ -1,5 +1,21 @@
 
 
+
+
+# 2023.0.5
+
+2025-01-10
+
+ - Spring Cloud Starter Build `2023.0.5` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2023.0.5))
+ - Spring Cloud Netflix `4.1.5` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/releases/tag/v4.1.5))
+ - Spring Cloud Config `4.1.5` ([issues](https://github.com/spring-cloud/spring-cloud-config/releases/tag/v4.1.5))
+ - Spring Cloud Build `4.1.5` ([issues](https://github.com/spring-cloud/spring-cloud-build/releases/tag/v4.1.5))
+ - Spring Cloud Kubernetes `3.1.5` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/releases/tag/v3.1.5))
+ - Spring Cloud Stream `4.1.5` ([issues](https://github.com/spring-cloud/spring-cloud-stream/releases/tag/v4.1.5))
+ - Spring Cloud Function `4.1.5` ([issues](https://github.com/spring-cloud/spring-cloud-function/releases/tag/v4.1.5))
+ - Spring Cloud Circuitbreaker `3.1.4` ([issues](https://github.com/spring-cloud/spring-cloud-circuitbreaker/releases/tag/v3.1.4))
+
+
 # 2023.0.4
 
 2024-11-26

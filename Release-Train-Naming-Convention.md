@@ -32,8 +32,8 @@ We will continue to use London Tube Station names for code names. These names wi
 
 Calver Release Trains
 
-* 2024.0 (codename Northfields)
-* 2023.0 (codename Moorgate)
+* 2024.0 (codename Moorgate)
+* 2023.0 (codename Leyton)
 * 2022.0 (codename Kilburn)
 * 2021.0 (codename Jubilee)
 * 2020.0 (codename `Ilford`)

@@ -11,6 +11,47 @@
 
 # 2025.0.0
 
+## Breaking Changes
+
+### Spring Cloud Gateway
+
+- New Module and Starter names have been created, and the old names are deprecated. The new and deprecated artifacts are listed in the table below [#3645](https://github.com/spring-cloud/spring-cloud-gateway/pull/3645). These new names clarify the two styles of gateway (server or proxy exchange) as well as the two web stacks from Spring Framework (Web MCV and WebFlux). Use of the deprecated artifacts will add a warning message in the logs.
+
+| Deprecated Artifact | New Artifact |
+| ------ | ------- |
+| spring-cloud-gateway-server | spring-cloud-gateway-server-webflux |
+| spring-cloud-gateway-server-mvc | spring-cloud-gateway-server-webmvc |
+| spring-cloud-starter-gateway-server | spring-cloud-starter-gateway-server-webflux |
+| spring-cloud-starter-gateway-server-mvc | spring-cloud-starter-gateway-server-webmvc |
+| spring-cloud-gateway-mvc | spring-cloud-gateway-proxyexchange-webmvc |
+| spring-cloud-gateway-webflux | spring-cloud-gateway-proxyexchange-webflux |
+
+- Migration to new property prefixes to match the new module names: [#3361](https://github.com/spring-cloud/spring-cloud-gateway/issues/3361), [#3362](https://github.com/spring-cloud/spring-cloud-gateway/issues/3362), [#3363](https://github.com/spring-cloud/spring-cloud-gateway/issues/3363), [#3647](https://github.com/spring-cloud/spring-cloud-gateway/issues/3647). Use `spring-boot-properties-migrator` to support the deprecated prefixes. The table below lists the module or starter, its old prefix, and the new replacement prefix.
+
+| Module/Starter                              | Deprecated prefix            | New prefix                                     |
+|---------------------------------------------|------------------------------|------------------------------------------------|
+| spring-cloud-starter-gateway-server-webflux | spring.cloud.gateway.*       | spring.cloud.gateway.server.webflux.*          |
+| spring-cloud-starter-gateway-server-webmvc  | spring.cloud.gateway.mvc.*   | spring.cloud.gateway.server.webmvc.*           |
+| spring-cloud-gateway-proxyexchange-webflux  | spring.cloud.gateway.proxy.* | spring.cloud.gateway.proxy-exchange.webflux.*  |
+| spring-cloud-gateway-proxyexchange-webmvc   | spring.cloud.gateway.proxy.* | spring.cloud.gateway.proxy-exchange.webmvc.*   |
+
+- The `X-Forwarded-*` and `Forwarded` header functionality will be disabled by default with the fix versions. If you require `X-Forwarded-*` or `Forwarded` header functionality, set `spring.cloud.gateway.server.webflux.trusted-proxies` to a Java Regular Expression that specifies the proxies whose headers you trust. If you are using Spring Cloud Gateway Server MVC (only available from 4.1.x onward) set `spring.cloud.gateway.mvc.trusted-proxies`. For example for Spring Cloud Gateway Server:
+
+```properties
+spring.cloud.gateway.server.webflux.trusted-proxies=10\.0\.0\..*
+```
+For example, for Spring Cloud Gateway Server WebMVC:
+
+```properties
+spring.cloud.gateway.server.webmvc.trusted-proxies=10\.0\.0\..*
+```
+
+### Spring Cloud Kubernetes
+
+- Upgrade To Fabric8 7.3.1 from 6.13.x. This is necessary due to the use of Jackson 2.19.x in Spring Boot 3.5.0.
+There is precedence in upgrading a major dependency in a minor with Spring Data and database drivers. [#1923](https://github.com/spring-cloud/spring-cloud-kubernetes/issues/1923).
+
+
 2025-05-29
 
  - Spring Cloud Starter Build `2025.0.0` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2025.0.0))

@@ -6,6 +6,8 @@
 
 # 2023.0.6
 
+This is the final Open Source release of the 2023.0 release train. It now enters commercial support.
+
 2025-06-24
 
  - Spring Cloud Gateway `4.1.9` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/releases/tag/v4.1.9))

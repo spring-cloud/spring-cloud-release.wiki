@@ -1,12 +1,12 @@
 
 
 
-
-
-
 # 2023.0.6
 
 This is the final Open Source release of the 2023.0 release train. It now enters commercial support.
+
+**BREAKING CHANGES**:
+The artifact `spring-cloud-stub-runner-boot` will no longer be available on Maven Central beginning with Spring Cloud Contact 4.1.6. There are restrictions in place from Maven Central that no longer allow the publication of executable jar files since these files are typically not used as dependencies. If you require the use of `spring-cloud-stub-runner-boot` you can use the [Spring Cloud Contract Docker image](https://docs.spring.io/spring-cloud-contract/reference/4.1/docker-project.html) or build the artifact from source.
 
 2025-06-24
 

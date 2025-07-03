@@ -21,25 +21,25 @@ For example, Spring Cloud 2023.0 (Leyton) supports Spring Boot 3.3.x and 3.2.x. 
 ### Supported Releases
 The following table is a list of Spring Cloud Release Trains, the supported Spring Boot versions, and the included projects. Each project has a link to the official support timelines on https://spring.io. The header row is the Release Train name. For Release Trains with CALVER, the codename is included in parenthesis. The first column is the project name with a link to the support page. This table may include Release Trains that are under current development. The Release Train for these are in *italics*. For convenience, Release Trains outside of the OSS support policy are marked with strikethrough (please see the project page for up-to-date information).
 
-|     | 2025.0 (Northfields) | 2024.0 (Moorgate) | 2023.0 (Leyton) | ~~2022.0 (Kilburn)~~ |
-| --- | ---------------------- | ----------------- | --------------- | -------------------- |
-[spring-boot](https://spring.io/projects/spring-boot#support) | 3.5.x | 3.4.x | 3.3.x/3.2.x | 3.1.x/3.0.x |
- |  |  |  |
-[spring-cloud-bus](https://spring.io/projects/spring-cloud-bus#support) | 4.3.x  | 4.2.x | 4.1.x | 4.0.x |
-[spring-cloud-circuitbreaker](https://spring.io/projects/spring-cloud-circuitbreaker#support) | 3.3.x  | 3.2.x  | 3.1.x | 3.0.x
-[spring-cloud-commons](https://spring.io/projects/spring-cloud-commons#support) | 4.3.x | 4.2.x | 4.1.x | 4.0.x  |
-[spring-cloud-config](https://spring.io/projects/spring-cloud-config#support) | 4.3.x  | 4.2.x | 4.2.x | 4.1.x | 4.0.x  |
-[spring-cloud-consul](https://spring.io/projects/spring-cloud-consul#support) | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
-[spring-cloud-contract](https://spring.io/projects/spring-cloud-contract#support) | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
-[spring-cloud-function](https://spring.io/projects/spring-cloud-function#support) | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
-[spring-cloud-gateway](https://spring.io/projects/spring-cloud-gateway#support) | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
-[spring-cloud-kubernetes](https://spring.io/projects/spring-cloud-kubernetes#support) | 3.3.x  | 3.2.x | 3.1.x | 3.0.x  |
-[spring-cloud-netflix](https://spring.io/projects/spring-cloud-netflix#support) | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
-[spring-cloud-openfeign](https://spring.io/projects/spring-cloud-openfeign#support) | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
-[spring-cloud-stream](https://spring.io/projects/spring-cloud-stream#support) | 4.3.x  | 4.2.x | 4.1.x | 4.0.x |
-[spring-cloud-task](https://spring.io/projects/spring-cloud-task#support) | 3.3.x  | 3.2.x | 3.1.x | 3.0.x |
-[spring-cloud-vault](https://spring.io/projects/spring-cloud-vault#support) | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
-[spring-cloud-zookeeper](https://spring.io/projects/spring-cloud-zookeeper#support) | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
+|     | _2025.1 (Oakwood)_ | 2025.0 (Northfields)   | 2024.0 (Moorgate) | 2023.0 (Leyton) | ~~2022.0 (Kilburn)~~ |
+| --- | ---------------- | ---------------- | ---------------------- | --------------- | -------------------- |
+[spring-boot](https://spring.io/projects/spring-boot#support) | _4.0.x_ | 3.5.x | 3.4.x | 3.3.x/3.2.x | 3.1.x/3.0.x |
+ |  |  |  |  |
+[spring-cloud-bus](https://spring.io/projects/spring-cloud-bus#support) | _5.0.x_ | 4.3.x  | 4.2.x | 4.1.x | 4.0.x |
+[spring-cloud-circuitbreaker](https://spring.io/projects/spring-cloud-circuitbreaker#support) | _5.0.x_ | 3.3.x  | 3.2.x  | 3.1.x | 3.0.x
+[spring-cloud-commons](https://spring.io/projects/spring-cloud-commons#support) | _5.0.x_ | 4.3.x | 4.2.x | 4.1.x | 4.0.x  |
+[spring-cloud-config](https://spring.io/projects/spring-cloud-config#support) | _5.0.x_ | 4.3.x  | 4.2.x | 4.2.x | 4.1.x | 4.0.x  |
+[spring-cloud-consul](https://spring.io/projects/spring-cloud-consul#support) | _5.0.x_ | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
+[spring-cloud-contract](https://spring.io/projects/spring-cloud-contract#support) | _5.0.x_ | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
+[spring-cloud-function](https://spring.io/projects/spring-cloud-function#support) | _5.0.x_ | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
+[spring-cloud-gateway](https://spring.io/projects/spring-cloud-gateway#support) | _5.0.x_ | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
+[spring-cloud-kubernetes](https://spring.io/projects/spring-cloud-kubernetes#support) | _5.0.x_ | 3.3.x  | 3.2.x | 3.1.x | 3.0.x  |
+[spring-cloud-netflix](https://spring.io/projects/spring-cloud-netflix#support) | _5.0.x_ | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
+[spring-cloud-openfeign](https://spring.io/projects/spring-cloud-openfeign#support) | _5.0.x_ | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
+[spring-cloud-stream](https://spring.io/projects/spring-cloud-stream#support) | _5.0.x_ | 4.3.x  | 4.2.x | 4.1.x | 4.0.x |
+[spring-cloud-task](https://spring.io/projects/spring-cloud-task#support) | _5.0.x_ | 3.3.x  | 3.2.x | 3.1.x | 3.0.x |
+[spring-cloud-vault](https://spring.io/projects/spring-cloud-vault#support) | _5.0.x_ | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
+[spring-cloud-zookeeper](https://spring.io/projects/spring-cloud-zookeeper#support) | _5.0.x_ | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
 
 ### Historical Versions
 

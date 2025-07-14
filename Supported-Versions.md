@@ -28,7 +28,7 @@ The following table is a list of Spring Cloud Release Trains, the supported Spri
 [spring-cloud-bus](https://spring.io/projects/spring-cloud-bus#support) | _5.0.x_ | 4.3.x  | 4.2.x | 4.1.x | 4.0.x |
 [spring-cloud-circuitbreaker](https://spring.io/projects/spring-cloud-circuitbreaker#support) | _5.0.x_ | 3.3.x  | 3.2.x  | 3.1.x | 3.0.x
 [spring-cloud-commons](https://spring.io/projects/spring-cloud-commons#support) | _5.0.x_ | 4.3.x | 4.2.x | 4.1.x | 4.0.x  |
-[spring-cloud-config](https://spring.io/projects/spring-cloud-config#support) | _5.0.x_ | 4.3.x  | 4.2.x | 4.2.x | 4.1.x | 4.0.x  |
+[spring-cloud-config](https://spring.io/projects/spring-cloud-config#support) | _5.0.x_ | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
 [spring-cloud-consul](https://spring.io/projects/spring-cloud-consul#support) | _5.0.x_ | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
 [spring-cloud-contract](https://spring.io/projects/spring-cloud-contract#support) | _5.0.x_ | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |
 [spring-cloud-function](https://spring.io/projects/spring-cloud-function#support) | _5.0.x_ | 4.3.x  | 4.2.x | 4.1.x | 4.0.x  |

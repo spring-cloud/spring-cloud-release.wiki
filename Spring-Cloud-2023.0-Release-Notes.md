@@ -3,6 +3,16 @@
 
 
 
+
+
+# 2023.0.8
+
+2025-08-28
+
+ - Spring Cloud Starter Build `2023.0.8` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2023.0.8))
+ - Spring Cloud Config `4.1.8` ([issues](https://github.com/spring-cloud/spring-cloud-config/releases/tag/v4.1.8))
+
+
 # 2023.0.7
 
 2025-08-27

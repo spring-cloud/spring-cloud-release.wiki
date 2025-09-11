@@ -1,6 +1,31 @@
 
 
 
+
+
+# 2025.1.0-M2
+
+2025-09-11
+
+ - Spring Cloud Config `5.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-config/releases/tag/v5.0.0-M2))
+ - Spring Cloud Build `5.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-build/releases/tag/v5.0.0-M2))
+ - Spring Cloud Commons `5.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-commons/releases/tag/v5.0.0-M2))
+ - Spring Cloud Stream `5.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-stream/releases/tag/v5.0.0-M2))
+ - Spring Cloud Kubernetes `5.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/releases/tag/v5.0.0-M2))
+ - Spring Cloud Task `5.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-task/releases/tag/v5.0.0-M2))
+ - Spring Cloud Contract `5.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-contract/releases/tag/v5.0.0-M2))
+ - Spring Cloud Consul `5.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-consul/releases/tag/v5.0.0-M2))
+ - Spring Cloud Circuitbreaker `5.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-circuitbreaker/releases/tag/v5.0.0-M2))
+ - Spring Cloud Gateway `5.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/releases/tag/v5.0.0-M2))
+ - Spring Cloud Netflix `5.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/releases/tag/v5.0.0-M2))
+ - Spring Cloud Zookeeper `5.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/releases/tag/v5.0.0-M2))
+ - Spring Cloud Vault `5.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-vault/releases/tag/v5.0.0-M2))
+ - Spring Cloud Function `5.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-function/releases/tag/v5.0.0-M2))
+ - Spring Cloud Bus `5.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-bus/releases/tag/v5.0.0-M2))
+ - Spring Cloud Starter Build `2025.1.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2025.1.0-M2))
+ - Spring Cloud Openfeign `5.0.0-M2` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/releases/tag/v5.0.0-M2))
+
+
 # 2025.1.0-M1
 
 2025-07-29
@@ -22,5 +47,4 @@
  - Spring Cloud Function `5.0.0-M1` ([issues](https://github.com/spring-cloud/spring-cloud-function/releases/tag/v5.0.0-M1))
  - Spring Cloud Bus `5.0.0-M1` ([issues](https://github.com/spring-cloud/spring-cloud-bus/releases/tag/v5.0.0-M1))
  - Spring Cloud Starter Build `2025.1.0-M1` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2025.1.0-M1))
-
 

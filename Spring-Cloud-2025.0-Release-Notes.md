@@ -1,15 +1,4 @@
-
-
-
-
-
-
-
-
-
-
-
-# 2025.0.0
+# 2025.0
 
 ## Breaking Changes
 
@@ -51,6 +40,7 @@ spring.cloud.gateway.server.webmvc.trusted-proxies=10\.0\.0\..*
 - Upgrade To Fabric8 7.3.1 from 6.13.x. This is necessary due to the use of Jackson 2.19.x in Spring Boot 3.5.0.
 There is precedence in upgrading a major dependency in a minor with Spring Data and database drivers. [#1923](https://github.com/spring-cloud/spring-cloud-kubernetes/issues/1923).
 
+# 2025.0.0
 
 2025-05-29
 

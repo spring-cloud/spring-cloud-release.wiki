@@ -1,15 +1,12 @@
+# 2025.1
 
+## Breaking Changes
 
+Various breaking changes were made to accomodate Jackson 3, JSpecify Nullability, and breaking changes in Spring Framework 7 and Spring Boot 4.
 
+### Spring Cloud Release
 
-
-
-
-
-
-
-
-
+- The `spring-cloud-stater-parent` artifact has been removed ([#437](https://github.com/spring-cloud/spring-cloud-release/issues/437))
 
 # 2025.1.0
 

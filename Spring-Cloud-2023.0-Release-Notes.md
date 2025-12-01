@@ -5,6 +5,19 @@
 
 
 
+
+
+# 2023.0.9
+
+2025-12-01
+
+ - Spring Cloud Contract `4.1.8` ([issues](https://github.com/spring-cloud/spring-cloud-contract/releases/tag/v4.1.8))
+ - Spring Cloud Starter Build `2023.0.9` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2023.0.9))
+ - Spring Cloud Build `4.1.8` ([issues](https://github.com/spring-cloud/spring-cloud-build/releases/tag/v4.1.8))
+ - Spring Cloud Function `4.1.8` ([issues](https://github.com/spring-cloud/spring-cloud-function/releases/tag/v4.1.8))
+ - Spring Cloud Vault `4.1.6` ([issues](https://github.com/spring-cloud/spring-cloud-vault/releases/tag/v4.1.6))
+
+
 # 2023.0.8
 
 2025-08-28

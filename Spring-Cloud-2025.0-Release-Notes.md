@@ -10,8 +10,8 @@
 | ------ | ------- |
 | spring-cloud-gateway-server | spring-cloud-gateway-server-webflux |
 | spring-cloud-gateway-server-mvc | spring-cloud-gateway-server-webmvc |
-| spring-cloud-starter-gateway-server | spring-cloud-starter-gateway-server-webflux |
-| spring-cloud-starter-gateway-server-mvc | spring-cloud-starter-gateway-server-webmvc |
+| spring-cloud-starter-gateway | spring-cloud-starter-gateway-server-webflux |
+| spring-cloud-starter-gateway-mvc | spring-cloud-starter-gateway-server-webmvc |
 | spring-cloud-gateway-mvc | spring-cloud-gateway-proxyexchange-webmvc |
 | spring-cloud-gateway-webflux | spring-cloud-gateway-proxyexchange-webflux |
 

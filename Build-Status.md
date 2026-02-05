@@ -32,7 +32,7 @@
 
 [![Spring Cloud Config CI Job](https://github.com/spring-cloud/spring-cloud-config/actions/workflows/ci.yml/badge.svg?branch=4.2.x)](https://github.com/spring-cloud/spring-cloud-config/actions/workflows/ci.yml?query=branch%3A4.2.x)
 
-[![Spring Cloud Vault CI Job](https://github.com/spring-cloud/spring-cloud-vault/actions/workflows/ci.yml/badge.svg?branch=4.1.x)](https://github.com/spring-cloud/spring-cloud-vault/actions/workflows/ci.yml?query=branch%3A4.2.x)
+[![Spring Cloud Vault CI Job](https://github.com/spring-cloud/spring-cloud-vault/actions/workflows/ci.yml/badge.svg?branch=4.2.x)](https://github.com/spring-cloud/spring-cloud-vault/actions/workflows/ci.yml?query=branch%3A4.2.x)
 
 # 2023.0.x (Leyton)
 

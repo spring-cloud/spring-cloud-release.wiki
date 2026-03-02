@@ -7,6 +7,16 @@
 
 
 
+
+
+# 2024.0.5
+
+2026-03-02
+
+ - Spring Cloud Stream `4.2.5` ([issues](https://github.com/spring-cloud/spring-cloud-stream/releases/tag/v4.2.5))
+ - Spring Cloud Starter Build `2024.0.5` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2024.0.5))
+
+
 # 2024.0.4
 
 2026-02-27

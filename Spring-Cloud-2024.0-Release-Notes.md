@@ -9,6 +9,15 @@
 
 
 
+
+
+# 2024.0.6
+
+2026-03-03
+
+ - Spring Cloud Starter Build `2024.0.6` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2024.0.6))
+
+
 # 2024.0.5
 
 2026-03-02

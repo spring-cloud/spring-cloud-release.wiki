@@ -21,7 +21,7 @@ For example, Spring Cloud 2023.0 (Leyton) supports Spring Boot 3.3.x and 3.2.x. 
 ### Supported Releases
 The following table is a list of Spring Cloud Release Trains, the supported Spring Boot versions, and the included projects. Each project has a link to the official support timelines on https://spring.io. The header row is the Release Train name. For Release Trains with CALVER, the codename is included in parenthesis. The first column is the project name with a link to the support page. This table may include Release Trains that are under current development. The Release Train for these are in *italics*. For convenience, Release Trains outside of the OSS support policy are marked with strikethrough (please see the project page for up-to-date information).
 
-|     | _2025.1 (Oakwood)_ | 2025.0 (Northfields)   | 2024.0 (Moorgate) | 2023.0 (Leyton) | ~~2022.0 (Kilburn)~~ |
+|     | _2025.1 (Oakwood)_ | 2025.0 (Northfields)   | ~~2024.0 (Moorgate)~~ | ~~2023.0 (Leyton)~~ | ~~2022.0 (Kilburn)~~ |
 | --- | ---------------- | ---------------- | ---------------------- | --------------- | -------------------- |
 [spring-boot](https://spring.io/projects/spring-boot#support) | _4.0.x_ | 3.5.x | 3.4.x | 3.3.x/3.2.x | 3.1.x/3.0.x |
  |  |  |  |  |

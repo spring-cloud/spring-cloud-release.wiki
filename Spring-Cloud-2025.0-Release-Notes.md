@@ -3,6 +3,17 @@
 
 
 
+
+
+# 2025.0.2.1
+
+2026-05-20
+
+ - Spring Cloud Starter Build `2025.0.2.1` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2025.0.2.1))
+ - Spring Cloud Build `4.3.3.1` ([issues](https://github.com/spring-cloud/spring-cloud-build/releases/tag/v4.3.3.1))
+ - Spring Cloud Gateway `4.3.4.1` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/releases/tag/v4.3.4.1))
+
+
 # 2025.0.2
 
 2026-04-02

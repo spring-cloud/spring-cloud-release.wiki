@@ -1,6 +1,18 @@
 
 
 
+
+
+# 2025.1.1.1
+
+2026-05-20
+
+ - Spring Cloud Build `5.0.1.1` ([issues](https://github.com/spring-cloud/spring-cloud-build/releases/tag/v5.0.1.1))
+ - Spring Cloud Gateway `5.0.1.1` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/releases/tag/v5.0.1.1))
+ - Spring Cloud Starter Build `2025.1.1.1` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2025.1.1.1))
+ - Spring Cloud Commons `5.0.1.1` ([issues](https://github.com/spring-cloud/spring-cloud-commons/releases/tag/v5.0.1.1))
+
+
 # 2025.1.1
 
 2026-01-29

@@ -11,6 +11,25 @@
 
 
 
+
+
+# 2024.0.7
+
+2026-05-21
+
+ - Spring Cloud Gateway `4.2.9` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/releases/tag/v4.2.9))
+ - Spring Cloud Netflix `4.2.5` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/releases/tag/v4.2.5))
+ - Spring Cloud Config `4.2.8` ([issues](https://github.com/spring-cloud/spring-cloud-config/releases/tag/v4.2.8))
+ - Spring Cloud Build `4.2.6` ([issues](https://github.com/spring-cloud/spring-cloud-build/releases/tag/v4.2.6))
+ - Spring Cloud Function `4.2.7` ([issues](https://github.com/spring-cloud/spring-cloud-function/releases/tag/v4.2.7))
+ - Spring Cloud Task `3.2.5` ([issues](https://github.com/spring-cloud/spring-cloud-task/releases/tag/v3.2.5))
+ - Spring Cloud Stream `4.2.6` ([issues](https://github.com/spring-cloud/spring-cloud-stream/releases/tag/v4.2.6))
+ - Spring Cloud Openfeign `4.2.6` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/releases/tag/v4.2.6))
+ - Spring Cloud Starter Build `2024.0.7` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2024.0.7))
+ - Spring Cloud Commons `4.2.6` ([issues](https://github.com/spring-cloud/spring-cloud-commons/releases/tag/v4.2.6))
+ - Spring Cloud Contract `4.2.5` ([issues](https://github.com/spring-cloud/spring-cloud-contract/releases/tag/v4.2.5))
+
+
 # 2024.0.6
 
 2026-03-03

@@ -5,6 +5,31 @@
 
 
 
+
+
+# 2025.0.3
+
+2026-06-11
+
+ - Spring Cloud Bus `4.3.2` ([issues](https://github.com/spring-cloud/spring-cloud-bus/releases/tag/v4.3.2))
+ - Spring Cloud Openfeign `4.3.3` ([issues](https://github.com/spring-cloud/spring-cloud-openfeign/releases/tag/v4.3.3))
+ - Spring Cloud Circuitbreaker `3.3.3` ([issues](https://github.com/spring-cloud/spring-cloud-circuitbreaker/releases/tag/v3.3.3))
+ - Spring Cloud Kubernetes `3.3.3` ([issues](https://github.com/spring-cloud/spring-cloud-kubernetes/releases/tag/v3.3.3))
+ - Spring Cloud Function `4.3.4` ([issues](https://github.com/spring-cloud/spring-cloud-function/releases/tag/v4.3.4))
+ - Spring Cloud Task `3.3.2` ([issues](https://github.com/spring-cloud/spring-cloud-task/releases/tag/v3.3.2))
+ - Spring Cloud Stream `4.3.3` ([issues](https://github.com/spring-cloud/spring-cloud-stream/releases/tag/v4.3.3))
+ - Spring Cloud Starter Build `2025.0.3` ([issues](https://github.com/spring-cloud/spring-cloud-starter-build/releases/tag/v2025.0.3))
+ - Spring Cloud Vault `4.3.3` ([issues](https://github.com/spring-cloud/spring-cloud-vault/releases/tag/v4.3.3))
+ - Spring Cloud Commons `4.3.3` ([issues](https://github.com/spring-cloud/spring-cloud-commons/releases/tag/v4.3.3))
+ - Spring Cloud Netflix `4.3.3` ([issues](https://github.com/spring-cloud/spring-cloud-netflix/releases/tag/v4.3.3))
+ - Spring Cloud Consul `4.3.3` ([issues](https://github.com/spring-cloud/spring-cloud-consul/releases/tag/v4.3.3))
+ - Spring Cloud Gateway `4.3.5` ([issues](https://github.com/spring-cloud/spring-cloud-gateway/releases/tag/v4.3.5))
+ - Spring Cloud Zookeeper `4.3.3` ([issues](https://github.com/spring-cloud/spring-cloud-zookeeper/releases/tag/v4.3.3))
+ - Spring Cloud Config `4.3.4` ([issues](https://github.com/spring-cloud/spring-cloud-config/releases/tag/v4.3.4))
+ - Spring Cloud Build `4.3.4` ([issues](https://github.com/spring-cloud/spring-cloud-build/releases/tag/v4.3.4))
+ - Spring Cloud Contract `4.3.4` ([issues](https://github.com/spring-cloud/spring-cloud-contract/releases/tag/v4.3.4))
+
+
 # 2025.0.2.1
 
 2026-05-20

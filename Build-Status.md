@@ -28,6 +28,6 @@
 
 [![Spring Cloud Config CI Job](https://github.com/spring-cloud/spring-cloud-config/actions/workflows/ci.yaml/badge.svg?branch=main)](https://github.com/spring-cloud/spring-cloud-config/actions/workflows/ci.yaml?query=branch%3Amain)
 
-[![Spring Cloud Contract CI Job](https://github.com/spring-cloud/spring-cloud-contract/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/spring-cloud/spring-cloud-contract/actions/workflows/ci.yml?query=branch%3Amain)
+[![Spring Cloud Contract CI Job](https://github.com/spring-cloud/spring-cloud-contract/actions/workflows/ci.yaml/badge.svg?branch=main)](https://github.com/spring-cloud/spring-cloud-contract/actions/workflows/ci.yaml?query=branch%3Amain)
 
 [![Spring Cloud Vault CI Job](https://github.com/spring-cloud/spring-cloud-vault/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/spring-cloud/spring-cloud-vault/actions/workflows/ci.yml?query=branch%3Amain)

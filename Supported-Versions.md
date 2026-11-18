@@ -1,5 +1,5 @@
 ## Spring Cloud Support Policy
-Spring Cloud follows the [VMware Tanzu OSS support policy](https://tanzu.vmware.com/support/oss) for critical bugs and security issues.
+Spring Cloud follows the [Enterprise Support policy](https://enterprise.spring.io/lts-releases#support-policy) for critical bugs and security issues.
 
 * Major versions are supported for at least 3 years from the release date (but you must run a supported minor version).
 * Minor versions are supported for at least 12 months.

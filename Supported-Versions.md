@@ -26,7 +26,7 @@ The following table is a list of Spring Cloud Release Trains, the supported Spri
 
 |     | 2025.1 (Oakwood) | ~~2025.0 (Northfields)~~   | ~~2024.0 (Moorgate)~~ | ~~2023.0 (Leyton)~~ | 
 | --- | ---------------- | ---------------- | ---------------------- | --------------- | 
-[spring-boot](https://spring.io/projects/spring-boot#support) | 4.0.x | 3.5.x | 3.4.x | 3.3.x/3.2.x | 
+[spring-boot](https://spring.io/projects/spring-boot#support) | 4.1.x/4.0.x | 3.5.x | 3.4.x | 3.3.x/3.2.x | 
  |  |  |  |  |
 [spring-cloud-bus](https://spring.io/projects/spring-cloud-bus#support) | 5.0.x | 4.3.x | 4.2.x | 4.1.x | 
 [spring-cloud-circuitbreaker](https://spring.io/projects/spring-cloud-circuitbreaker#support) | 5.0.x | 3.3.x | 3.2.x | 3.1.x |

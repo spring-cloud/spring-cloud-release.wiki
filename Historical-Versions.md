@@ -32,4 +32,4 @@ The following table is a list of EOL Spring Cloud Release Trains, the supported 
 
 ## Community Projects
 
-Two community-supported projects, [Spring Cloud AWS](https://spring.io/project/spring-cloud-aws) and [Spring Cloud GCP](https://spring.io/project/spring-cloud-gcp), were included in various release trains. These projects are not included in the table above, as they are not subject to the Spring OSS support policy. 
+Two community-supported projects, [Spring Cloud AWS](https://spring.io/project/spring-cloud-aws) and [Spring Cloud GCP](https://spring.io/project/spring-cloud-gcp), were included in various release trains. These projects are not included in the table above, as they are not subject to the Spring OSS support policy. Spring Cloud Contract has [transitioned](https://spring.io/blog/2026/07/06/spring-cloud-contract-transition-to-stubbornsh) to a community project and is no longer maintained by the Spring team.

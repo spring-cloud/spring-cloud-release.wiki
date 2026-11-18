@@ -16,7 +16,7 @@ Release Trains are a collection of individual projects. As such, release trains 
 
 While release trains do not have a support timeline, you can assume all the projects within a given release train are still supported if the latest Spring Boot version supported by a given release train is still supported.  In general projects within a given Spring Cloud release train will no longer be supported within 3 months after Spring Boot ends its support.  Spring Boot support timelines can be found [here](https://spring.io/projects/spring-boot#support).
 
-For example, Spring Cloud 2023.0 (Leyton) supports Spring Boot 3.3.x and 3.2.x.  You can assume that all the projects within the Spring cloud 2023.0 release train are still supported as long as Spring Boot 3.3.x is still supported.
+For example, Spring Cloud 2025.1 (Oakwood) supports Spring Boot 4.1.x and 4.0.x.  You can assume that all the projects within the Spring cloud 2025.1 release train are still supported as long as Spring Boot 4.1.x is still supported.
 
 ### Supported Releases
 
